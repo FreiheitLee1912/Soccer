@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T03:21:29.896Z",
-  "coverage_from": "2026-11-22T03:21:29.896Z",
-  "coverage_to": "2026-12-28T03:21:29.896Z",
+  "updated_at": "2026-11-30T23:29:34.427Z",
+  "coverage_from": "2026-11-22T23:29:34.427Z",
+  "coverage_to": "2026-12-28T23:29:34.427Z",
   "checked_club_ids": [
     9826,
     10252,
@@ -83,25 +83,6 @@
     6019
   ],
   "fixtures": [
-    {
-      "match_id": "5749761",
-      "club_id": 8529,
-      "home": "Cagliari",
-      "home_id": 8529,
-      "away": "Milan",
-      "away_id": 8564,
-      "competition": "Serie A",
-      "competition_id": 55,
-      "competition_type": "league",
-      "round": "",
-      "kickoff_utc": "2026-11-30T19:45:00.000Z",
-      "kickoff_local": "2026-11-30T20:45:00",
-      "venue_timezone": "Europe/Rome",
-      "timezone_basis": "Domestic competition country",
-      "status": "Scheduled",
-      "source_url": "https://www.fotmob.com/matches/cagliari-vs-milan/2ezhcz#5749761",
-      "team_source_url": "https://www.fotmob.com/teams/8529/fixtures/team"
-    },
     {
       "match_id": "6419859",
       "club_id": 6019,
@@ -4264,25 +4245,6 @@
       "team_source_url": "https://www.fotmob.com/teams/9988/fixtures/team"
     },
     {
-      "match_id": "5765981",
-      "club_id": 1581,
-      "home": "Rijeka",
-      "home_id": 10162,
-      "away": "Slaven",
-      "away_id": 1581,
-      "competition": "Croatian HNL",
-      "competition_id": 252,
-      "competition_type": "league",
-      "round": "",
-      "kickoff_utc": "2026-12-19T00:00:00.000Z",
-      "kickoff_local": "2026-12-19T01:00:00",
-      "venue_timezone": "Europe/Zagreb",
-      "timezone_basis": "Domestic competition country",
-      "status": "Scheduled",
-      "source_url": "https://www.fotmob.com/matches/slaven-vs-rijeka/151z5p#5765981",
-      "team_source_url": "https://www.fotmob.com/teams/1581/fixtures/team"
-    },
-    {
       "match_id": "5881769",
       "club_id": 8152,
       "home": "St. Pauli",
@@ -4568,6 +4530,25 @@
       "team_source_url": "https://www.fotmob.com/teams/10172/fixtures/team"
     },
     {
+      "match_id": "5868180",
+      "club_id": 10267,
+      "home": "Valencia",
+      "home_id": 10267,
+      "away": "Espanyol",
+      "away_id": 8558,
+      "competition": "La Liga",
+      "competition_id": 87,
+      "competition_type": "league",
+      "round": "",
+      "kickoff_utc": "2026-12-19T15:15:00.000Z",
+      "kickoff_local": "2026-12-19T16:15:00",
+      "venue_timezone": "Europe/Madrid",
+      "timezone_basis": "Domestic competition country",
+      "status": "Scheduled",
+      "source_url": "https://www.fotmob.com/matches/espanyol-vs-valencia/2xi6sb#5868180",
+      "team_source_url": "https://www.fotmob.com/teams/10267/fixtures/team"
+    },
+    {
       "match_id": "5781848",
       "club_id": 10229,
       "home": "Excelsior",
@@ -4585,6 +4566,25 @@
       "status": "Scheduled",
       "source_url": "https://www.fotmob.com/matches/excelsior-vs-az-alkmaar/3ggw05#5781848",
       "team_source_url": "https://www.fotmob.com/teams/10229/fixtures/team"
+    },
+    {
+      "match_id": "5765981",
+      "club_id": 1581,
+      "home": "Rijeka",
+      "home_id": 10162,
+      "away": "Slaven",
+      "away_id": 1581,
+      "competition": "Croatian HNL",
+      "competition_id": 252,
+      "competition_type": "league",
+      "round": "",
+      "kickoff_utc": "2026-12-19T17:00:00.000Z",
+      "kickoff_local": "2026-12-19T18:00:00",
+      "venue_timezone": "Europe/Zagreb",
+      "timezone_basis": "Domestic competition country",
+      "status": "Scheduled",
+      "source_url": "https://www.fotmob.com/matches/slaven-vs-rijeka/151z5p#5765981",
+      "team_source_url": "https://www.fotmob.com/teams/1581/fixtures/team"
     },
     {
       "match_id": "5853591",
@@ -4718,6 +4718,25 @@
       "status": "Scheduled",
       "source_url": "https://www.fotmob.com/matches/sporting-charleroi-vs-genk/3ark0i#5811839",
       "team_source_url": "https://www.fotmob.com/teams/9987/fixtures/team"
+    },
+    {
+      "match_id": "5868175",
+      "club_id": 8560,
+      "home": "Barcelona",
+      "home_id": 8634,
+      "away": "Real Sociedad",
+      "away_id": 8560,
+      "competition": "La Liga",
+      "competition_id": 87,
+      "competition_type": "league",
+      "round": "",
+      "kickoff_utc": "2026-12-19T20:00:00.000Z",
+      "kickoff_local": "2026-12-19T21:00:00",
+      "venue_timezone": "Europe/Madrid",
+      "timezone_basis": "Domestic competition country",
+      "status": "Scheduled",
+      "source_url": "https://www.fotmob.com/matches/real-sociedad-vs-barcelona/2g0lhd#5868175",
+      "team_source_url": "https://www.fotmob.com/teams/8560/fixtures/team"
     },
     {
       "match_id": "5887710",
@@ -4891,25 +4910,6 @@
       "team_source_url": "https://www.fotmob.com/teams/8529/fixtures/team"
     },
     {
-      "match_id": "5868175",
-      "club_id": 8560,
-      "home": "Barcelona",
-      "home_id": 8634,
-      "away": "Real Sociedad",
-      "away_id": 8560,
-      "competition": "La Liga",
-      "competition_id": 87,
-      "competition_type": "league",
-      "round": "",
-      "kickoff_utc": "2026-12-20T14:00:00.000Z",
-      "kickoff_local": "2026-12-20T15:00:00",
-      "venue_timezone": "Europe/Madrid",
-      "timezone_basis": "Domestic competition country",
-      "status": "Scheduled",
-      "source_url": "https://www.fotmob.com/matches/real-sociedad-vs-barcelona/2g0lhd#5868175",
-      "team_source_url": "https://www.fotmob.com/teams/8560/fixtures/team"
-    },
-    {
       "match_id": "5795574",
       "club_id": 9826,
       "home": "Sunderland",
@@ -4965,25 +4965,6 @@
       "status": "Scheduled",
       "source_url": "https://www.fotmob.com/matches/ipswich-town-vs-brighton-hove-albion/3ccoit#5795568",
       "team_source_url": "https://www.fotmob.com/teams/10204/fixtures/team"
-    },
-    {
-      "match_id": "5868180",
-      "club_id": 10267,
-      "home": "Valencia",
-      "home_id": 10267,
-      "away": "Espanyol",
-      "away_id": 8558,
-      "competition": "La Liga",
-      "competition_id": 87,
-      "competition_type": "league",
-      "round": "",
-      "kickoff_utc": "2026-12-20T14:00:00.000Z",
-      "kickoff_local": "2026-12-20T15:00:00",
-      "venue_timezone": "Europe/Madrid",
-      "timezone_basis": "Domestic competition country",
-      "status": "Scheduled",
-      "source_url": "https://www.fotmob.com/matches/espanyol-vs-valencia/2xi6sb#5868180",
-      "team_source_url": "https://www.fotmob.com/teams/10267/fixtures/team"
     },
     {
       "match_id": "5881264",
@@ -5725,6 +5706,25 @@
       "status": "Scheduled",
       "source_url": "https://www.fotmob.com/matches/arsenal-vs-crystal-palace/36ytc8#5795577",
       "team_source_url": "https://www.fotmob.com/teams/9826/fixtures/team"
+    },
+    {
+      "match_id": "5887719",
+      "club_id": 158085,
+      "home": "Gil Vicente",
+      "home_id": 9764,
+      "away": "Arouca",
+      "away_id": 158085,
+      "competition": "Primeira Liga",
+      "competition_id": 61,
+      "competition_type": "league",
+      "round": "",
+      "kickoff_utc": "2026-12-28T18:45:00.000Z",
+      "kickoff_local": "2026-12-28T18:45:00",
+      "venue_timezone": "Europe/Lisbon",
+      "timezone_basis": "Domestic competition country",
+      "status": "Scheduled",
+      "source_url": "https://www.fotmob.com/matches/gil-vicente-vs-arouca/6gyvnwh#5887719",
+      "team_source_url": "https://www.fotmob.com/teams/158085/fixtures/team"
     }
   ]
 }
