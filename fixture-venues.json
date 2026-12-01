@@ -1,60 +1,45 @@
 {
-  "updated_at": "2026-12-01T10:36:30.275Z",
+  "updated_at": "2026-12-01T23:29:32.622Z",
   "venues": [
-    {
-      "match_id": "6535679",
-      "city": "Nykøbing Falster",
-      "stadium": "Lollands Bank Park",
-      "country": "Denmark",
-      "source_url": "https://www.fotmob.com/matches/brondby-if-vs-nykobing-fc/1dxhcbrc#6535679",
-      "checked_at": "2026-12-01T10:36:01.653Z"
-    },
-    {
-      "match_id": "6545820",
-      "city": "Mönchengladbach",
-      "stadium": "ista-Borussia-Park",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/darmstadt-vs-borussia-monchengladbach/2ozxxb#6545820",
-      "checked_at": "2026-12-01T10:36:01.883Z"
-    },
-    {
-      "match_id": "1000024661",
-      "city": "Albacete",
-      "stadium": "Estadio Carlos Belmonte",
-      "country": "Spain",
-      "source_url": "https://www.fotmob.com/matches/las-palmas-vs-albacete/2b0shf#1000024661",
-      "checked_at": "2026-12-01T10:36:01.897Z"
-    },
-    {
-      "match_id": "6545819",
-      "city": "München",
-      "stadium": "Allianz Arena",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/hertha-bsc-vs-bayern-munchen/2ogmiv#6545819",
-      "checked_at": "2026-12-01T10:36:01.942Z"
-    },
-    {
-      "match_id": "6419859",
-      "city": null,
-      "stadium": null,
-      "source_url": "https://www.fotmob.com/matches/slovan-bratislava-vs-fk-pohronie/ka9jrz4#6419859",
-      "checked_at": "2026-11-03T23:45:06.051Z"
-    },
     {
       "match_id": "6535681",
       "city": "København",
       "stadium": "Parken",
       "country": "Denmark",
       "source_url": "https://www.fotmob.com/matches/fc-midtjylland-vs-fc-kobenhavn/293ehv#6535681",
-      "checked_at": "2026-12-01T10:36:02.018Z"
+      "checked_at": "2026-12-01T23:29:03.890Z"
     },
     {
-      "match_id": "6545822",
-      "city": "Kiel",
-      "stadium": "Holstein-Stadion",
+      "match_id": "6545821",
+      "city": "Kaiserslautern",
+      "stadium": "Fritz-Walter-Stadion",
       "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/holstein-kiel-vs-1-fc-koln/2cr1gm#6545822",
-      "checked_at": "2026-12-01T10:36:02.472Z"
+      "source_url": "https://www.fotmob.com/matches/kaiserslautern-vs-freiburg/2b40gg#6545821",
+      "checked_at": "2026-12-01T23:29:04.352Z"
+    },
+    {
+      "match_id": "5795542",
+      "city": "Manchester",
+      "stadium": "Etihad Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/manchester-city-vs-leeds-united/2d8203#5795542",
+      "checked_at": "2026-12-01T23:29:04.551Z"
+    },
+    {
+      "match_id": "5795541",
+      "city": "Liverpool",
+      "stadium": "Anfield",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/sunderland-vs-liverpool/2fa48t#5795541",
+      "checked_at": "2026-12-01T23:29:04.613Z"
+    },
+    {
+      "match_id": "5868239",
+      "city": "Donostia-San Sebastián",
+      "stadium": "Estadio Municipal de Anoeta",
+      "country": "Spain",
+      "source_url": "https://www.fotmob.com/matches/real-sociedad-vs-real-madrid/2g087q#5868239",
+      "checked_at": "2026-12-01T23:29:04.643Z"
     },
     {
       "match_id": "1000024651",
@@ -62,7 +47,15 @@
       "stadium": "Estadio Ruta de la Plata",
       "country": "Spain",
       "source_url": "https://www.fotmob.com/matches/zamora-vs-real-valladolid/1ozdub#1000024651",
-      "checked_at": "2026-12-01T10:36:02.482Z"
+      "checked_at": "2026-12-01T23:29:04.802Z"
+    },
+    {
+      "match_id": "6545816",
+      "city": "Frankfurt am Main",
+      "stadium": "Deutsche Bank Park",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/borussia-dortmund-vs-eintracht-frankfurt/36cxvu#6545816",
+      "checked_at": "2026-12-01T23:29:04.838Z"
     },
     {
       "match_id": "6093728",
@@ -72,60 +65,12 @@
       "checked_at": "2026-11-05T02:03:01.099Z"
     },
     {
-      "match_id": "5795542",
-      "city": "Manchester",
-      "stadium": "Etihad Stadium",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/manchester-city-vs-leeds-united/2d8203#5795542",
-      "checked_at": "2026-12-01T10:36:02.540Z"
-    },
-    {
-      "match_id": "6545821",
-      "city": "Kaiserslautern",
-      "stadium": "Fritz-Walter-Stadion",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/kaiserslautern-vs-freiburg/2b40gg#6545821",
-      "checked_at": "2026-12-01T10:36:02.621Z"
-    },
-    {
-      "match_id": "5868239",
-      "city": "Donostia-San Sebastián",
-      "stadium": "Estadio Municipal de Anoeta",
-      "country": "Spain",
-      "source_url": "https://www.fotmob.com/matches/real-sociedad-vs-real-madrid/2g087q#5868239",
-      "checked_at": "2026-12-01T10:36:02.674Z"
-    },
-    {
-      "match_id": "5795539",
-      "city": "Coventry, West Midlands",
-      "stadium": "Coventry Building Society Arena",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/coventry-city-vs-ipswich-town/2uof5c#5795539",
-      "checked_at": "2026-12-01T10:36:02.910Z"
-    },
-    {
-      "match_id": "5795541",
-      "city": "Liverpool",
-      "stadium": "Anfield",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/sunderland-vs-liverpool/2fa48t#5795541",
-      "checked_at": "2026-12-01T10:36:03.073Z"
-    },
-    {
-      "match_id": "5795540",
-      "city": "Hull",
-      "stadium": "MKM Stadium",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/hull-city-vs-nottingham-forest/2y0dbc#5795540",
-      "checked_at": "2026-12-01T10:36:03.127Z"
-    },
-    {
       "match_id": "5795538",
       "city": "London",
       "stadium": "Stamford Bridge",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/chelsea-vs-crystal-palace/2rhvvj#5795538",
-      "checked_at": "2026-12-01T10:36:03.238Z"
+      "checked_at": "2026-12-01T23:29:05.195Z"
     },
     {
       "match_id": "6461137",
@@ -133,7 +78,15 @@
       "stadium": "Stadion Wankdorf",
       "country": "Switzerland",
       "source_url": "https://www.fotmob.com/matches/basel-vs-young-boys/3ck0ed#6461137",
-      "checked_at": "2026-12-01T10:36:03.311Z"
+      "checked_at": "2026-12-01T23:29:05.294Z"
+    },
+    {
+      "match_id": "5795540",
+      "city": "Hull",
+      "stadium": "MKM Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/hull-city-vs-nottingham-forest/2y0dbc#5795540",
+      "checked_at": "2026-12-01T23:29:05.442Z"
     },
     {
       "match_id": "5793992",
@@ -141,15 +94,15 @@
       "stadium": "Ibrox Stadium",
       "country": "Scotland",
       "source_url": "https://www.fotmob.com/matches/rangers-vs-dundee-united/2tqnxb#5793992",
-      "checked_at": "2026-12-01T10:36:03.519Z"
+      "checked_at": "2026-12-01T23:29:05.451Z"
     },
     {
-      "match_id": "6545816",
-      "city": "Frankfurt am Main",
-      "stadium": "Deutsche Bank Park",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/borussia-dortmund-vs-eintracht-frankfurt/36cxvu#6545816",
-      "checked_at": "2026-12-01T10:36:03.687Z"
+      "match_id": "5795535",
+      "city": "Bournemouth, Dorset",
+      "stadium": "Vitality Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/afc-bournemouth-vs-brighton-hove-albion/2y583t#5795535",
+      "checked_at": "2026-12-01T23:29:05.681Z"
     },
     {
       "match_id": "6537541",
@@ -159,52 +112,12 @@
       "checked_at": "2026-11-03T23:45:06.886Z"
     },
     {
-      "match_id": "6545823",
-      "city": "Bochum",
-      "stadium": "Ruhrstadion",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/augsburg-vs-bochum/2rw09e#6545823",
-      "checked_at": "2026-12-01T10:36:03.813Z"
-    },
-    {
-      "match_id": "5795535",
-      "city": "Bournemouth, Dorset",
-      "stadium": "Vitality Stadium",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/afc-bournemouth-vs-brighton-hove-albion/2y583t#5795535",
-      "checked_at": "2026-12-01T10:36:03.818Z"
-    },
-    {
-      "match_id": "5846035",
-      "city": "Altach",
-      "stadium": "Stadion Schnabelholz",
-      "country": "Austria",
-      "source_url": "https://www.fotmob.com/matches/altach-vs-salzburg/3bc4ok#5846035",
-      "checked_at": "2026-12-01T10:36:04.417Z"
-    },
-    {
-      "match_id": "6461993",
-      "city": "Bruxelles (Brussels)",
-      "stadium": "Stade Joseph Mariën",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/union-stgilloise-vs-westerlo/2o8hlg#6461993",
-      "checked_at": "2026-12-01T10:36:04.468Z"
-    },
-    {
-      "match_id": "5832981",
-      "city": "Waalwijk",
-      "stadium": "Mandemakers Stadion",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/rkc-waalwijk-vs-jong-az-alkmaar/31tbywjj#5832981",
-      "checked_at": "2026-12-01T10:36:04.528Z"
-    },
-    {
       "match_id": "1000024659",
       "city": "Jaén",
       "stadium": "Estadio Caja Rural La Victoria",
       "country": "Spain",
       "source_url": "https://www.fotmob.com/matches/real-jaen-vs-valencia/2p63c2#1000024659",
-      "checked_at": "2026-12-01T10:36:04.607Z"
+      "checked_at": "2026-12-01T23:29:05.902Z"
     },
     {
       "match_id": "5795536",
@@ -212,7 +125,23 @@
       "stadium": "Villa Park",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/everton-vs-aston-villa/2ykmb4#5795536",
-      "checked_at": "2026-12-01T10:36:04.750Z"
+      "checked_at": "2026-12-01T23:29:05.919Z"
+    },
+    {
+      "match_id": "6545823",
+      "city": "Bochum",
+      "stadium": "Ruhrstadion",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/augsburg-vs-bochum/2rw09e#6545823",
+      "checked_at": "2026-12-01T23:29:06.024Z"
+    },
+    {
+      "match_id": "5846035",
+      "city": "Altach",
+      "stadium": "Stadion Schnabelholz",
+      "country": "Austria",
+      "source_url": "https://www.fotmob.com/matches/altach-vs-salzburg/3bc4ok#5846035",
+      "checked_at": "2026-12-01T23:29:06.227Z"
     },
     {
       "match_id": "5881244",
@@ -220,7 +149,7 @@
       "stadium": "Allianz Arena",
       "country": "Germany",
       "source_url": "https://www.fotmob.com/matches/paderborn-vs-bayern-munchen/2rio35#5881244",
-      "checked_at": "2026-12-01T10:36:04.778Z"
+      "checked_at": "2026-12-01T23:29:06.406Z"
     },
     {
       "match_id": "5881749",
@@ -228,31 +157,23 @@
       "stadium": "BBBank Wildpark",
       "country": "Germany",
       "source_url": "https://www.fotmob.com/matches/holstein-kiel-vs-karlsruher-sc/28ikei#5881749",
-      "checked_at": "2026-12-01T10:36:05.156Z"
+      "checked_at": "2026-12-01T23:29:06.586Z"
     },
     {
-      "match_id": "5836971",
-      "city": "Bristol",
-      "stadium": "Ashton Gate Stadium",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/bristol-city-vs-swansea-city/2t4h64#5836971",
-      "checked_at": "2026-12-01T10:36:05.335Z"
+      "match_id": "6461993",
+      "city": "Bruxelles (Brussels)",
+      "stadium": "Stade Joseph Mariën",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/union-stgilloise-vs-westerlo/2o8hlg#6461993",
+      "checked_at": "2026-12-01T23:29:06.613Z"
     },
     {
-      "match_id": "5881750",
-      "city": "Nürnberg",
-      "stadium": "Max-Morlock-Stadion",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/1-fc-nurnberg-vs-bochum/2pa0el#5881750",
-      "checked_at": "2026-12-01T10:36:05.515Z"
-    },
-    {
-      "match_id": "5836970",
-      "city": "Bolton",
-      "stadium": "Toughsheet Community Stadium",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/bolton-wanderers-vs-blackburn-rovers/2g7z00#5836970",
-      "checked_at": "2026-12-01T10:36:05.550Z"
+      "match_id": "5832981",
+      "city": "Waalwijk",
+      "stadium": "Mandemakers Stadion",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/rkc-waalwijk-vs-jong-az-alkmaar/31tbywjj#5832981",
+      "checked_at": "2026-12-01T23:29:06.749Z"
     },
     {
       "match_id": "5881748",
@@ -260,7 +181,23 @@
       "stadium": "Fritz-Walter-Stadion",
       "country": "Germany",
       "source_url": "https://www.fotmob.com/matches/kaiserslautern-vs-greuther-furth/2b3nkb#5881748",
-      "checked_at": "2026-12-01T10:36:05.632Z"
+      "checked_at": "2026-12-01T23:29:06.931Z"
+    },
+    {
+      "match_id": "5881750",
+      "city": "Nürnberg",
+      "stadium": "Max-Morlock-Stadion",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/1-fc-nurnberg-vs-bochum/2pa0el#5881750",
+      "checked_at": "2026-12-01T23:29:07.097Z"
+    },
+    {
+      "match_id": "5836971",
+      "city": "Bristol",
+      "stadium": "Ashton Gate Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/bristol-city-vs-swansea-city/2t4h64#5836971",
+      "checked_at": "2026-12-01T23:29:07.168Z"
     },
     {
       "match_id": "5795548",
@@ -268,7 +205,23 @@
       "stadium": "Stamford Bridge",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/chelsea-vs-liverpool/2f3vr7#5795548",
-      "checked_at": "2026-12-01T10:36:06.195Z"
+      "checked_at": "2026-12-01T23:29:07.299Z"
+    },
+    {
+      "match_id": "5836970",
+      "city": "Bolton",
+      "stadium": "Toughsheet Community Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/bolton-wanderers-vs-blackburn-rovers/2g7z00#5836970",
+      "checked_at": "2026-12-01T23:29:07.350Z"
+    },
+    {
+      "match_id": "5868576",
+      "city": "Donostia-San Sebastián",
+      "stadium": "Estadio Izan",
+      "country": "Spain",
+      "source_url": "https://www.fotmob.com/matches/leganes-vs-real-sociedad-b/6luklpr#5868576",
+      "checked_at": "2026-12-01T23:29:07.383Z"
     },
     {
       "match_id": "5973017",
@@ -278,36 +231,12 @@
       "checked_at": "2026-11-26T23:29:45.189Z"
     },
     {
-      "match_id": "5772235",
-      "city": "Michalovce",
-      "stadium": "Futbalový štadión MFK Zemplín",
-      "country": "Slovakia",
-      "source_url": "https://www.fotmob.com/matches/slovan-bratislava-vs-zemplin-michalovce/23ftgk#5772235",
-      "checked_at": "2026-12-01T10:36:06.214Z"
-    },
-    {
       "match_id": "5881247",
       "city": "Freiburg im Breisgau",
       "stadium": "Europa-Park Stadion",
       "country": "Germany",
       "source_url": "https://www.fotmob.com/matches/hoffenheim-vs-freiburg/29vrqi#5881247",
-      "checked_at": "2026-12-01T10:36:06.342Z"
-    },
-    {
-      "match_id": "5868576",
-      "city": "Donostia-San Sebastián",
-      "stadium": "Estadio Izan",
-      "country": "Spain",
-      "source_url": "https://www.fotmob.com/matches/leganes-vs-real-sociedad-b/6luklpr#5868576",
-      "checked_at": "2026-12-01T10:36:06.541Z"
-    },
-    {
-      "match_id": "5795550",
-      "city": "Leeds, West Yorkshire",
-      "stadium": "Elland Road",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/leeds-united-vs-ipswich-town/2sevkh#5795550",
-      "checked_at": "2026-12-01T10:36:06.841Z"
+      "checked_at": "2026-12-01T23:29:07.853Z"
     },
     {
       "match_id": "5881243",
@@ -315,23 +244,7 @@
       "stadium": "BayArena",
       "country": "Germany",
       "source_url": "https://www.fotmob.com/matches/bayer-leverkusen-vs-borussia-monchengladbach/2o3iph#5881243",
-      "checked_at": "2026-12-01T10:36:06.872Z"
-    },
-    {
-      "match_id": "5881248",
-      "city": "Leipzig",
-      "stadium": "Red Bull Arena",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/mainz-05-vs-rb-leipzig/85g39yf#5881248",
-      "checked_at": "2026-12-01T10:36:06.938Z"
-    },
-    {
-      "match_id": "5836974",
-      "city": "London",
-      "stadium": "The Valley",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/charlton-athletic-vs-birmingham-city/2f5ck9#5836974",
-      "checked_at": "2026-12-01T10:36:07.037Z"
+      "checked_at": "2026-12-01T23:29:07.897Z"
     },
     {
       "match_id": "5836981",
@@ -339,7 +252,31 @@
       "stadium": "Molineux Stadium",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/southampton-vs-wolverhampton-wanderers/2eqbw8#5836981",
-      "checked_at": "2026-12-01T10:36:07.258Z"
+      "checked_at": "2026-12-01T23:29:08.097Z"
+    },
+    {
+      "match_id": "5881248",
+      "city": "Leipzig",
+      "stadium": "Red Bull Arena",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/mainz-05-vs-rb-leipzig/85g39yf#5881248",
+      "checked_at": "2026-12-01T23:29:08.103Z"
+    },
+    {
+      "match_id": "5772235",
+      "city": "Michalovce",
+      "stadium": "Futbalový štadión MFK Zemplín",
+      "country": "Slovakia",
+      "source_url": "https://www.fotmob.com/matches/slovan-bratislava-vs-zemplin-michalovce/23ftgk#5772235",
+      "checked_at": "2026-12-01T23:29:08.167Z"
+    },
+    {
+      "match_id": "5836974",
+      "city": "London",
+      "stadium": "The Valley",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/charlton-athletic-vs-birmingham-city/2f5ck9#5836974",
+      "checked_at": "2026-12-01T23:29:08.520Z"
     },
     {
       "match_id": "5795545",
@@ -347,15 +284,7 @@
       "stadium": "Vitality Stadium",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/hull-city-vs-afc-bournemouth/2hkhon#5795545",
-      "checked_at": "2026-12-01T10:36:07.303Z"
-    },
-    {
-      "match_id": "5795551",
-      "city": "Manchester",
-      "stadium": "Old Trafford",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/coventry-city-vs-manchester-united/2yo9qe#5795551",
-      "checked_at": "2026-12-01T10:36:07.529Z"
+      "checked_at": "2026-12-01T23:29:08.729Z"
     },
     {
       "match_id": "1000015047",
@@ -363,7 +292,23 @@
       "stadium": "Stadion Rajko Mitić",
       "country": "Serbia",
       "source_url": "https://www.fotmob.com/matches/fk-crvena-zvezda-vs-zeleznicar-pancevo/2zq4anet#1000015047",
-      "checked_at": "2026-12-01T10:36:07.562Z"
+      "checked_at": "2026-12-01T23:29:08.739Z"
+    },
+    {
+      "match_id": "5795551",
+      "city": "Manchester",
+      "stadium": "Old Trafford",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/coventry-city-vs-manchester-united/2yo9qe#5795551",
+      "checked_at": "2026-12-01T23:29:08.779Z"
+    },
+    {
+      "match_id": "5795550",
+      "city": "Leeds, West Yorkshire",
+      "stadium": "Elland Road",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/leeds-united-vs-ipswich-town/2sevkh#5795550",
+      "checked_at": "2026-12-01T23:29:08.830Z"
     },
     {
       "match_id": "5795546",
@@ -371,7 +316,7 @@
       "stadium": "Villa Park",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/crystal-palace-vs-aston-villa/3c0md7#5795546",
-      "checked_at": "2026-12-01T10:36:07.568Z"
+      "checked_at": "2026-12-01T23:29:08.885Z"
     },
     {
       "match_id": "5836979",
@@ -379,7 +324,7 @@
       "stadium": "bet365 Stadium",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/queens-park-rangers-vs-stoke-city/3fhgjf#5836979",
-      "checked_at": "2026-12-01T10:36:07.850Z"
+      "checked_at": "2026-12-01T23:29:09.212Z"
     },
     {
       "match_id": "1000015525",
@@ -387,15 +332,7 @@
       "stadium": "Stadion De Leunen",
       "country": "Belgium",
       "source_url": "https://www.fotmob.com/matches/francs-borains-vs-genk-u23/dw0lcghx#1000015525",
-      "checked_at": "2026-12-01T10:36:07.898Z"
-    },
-    {
-      "match_id": "5781823",
-      "city": "Tilburg",
-      "stadium": "Koning Willem II Stadion",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/willem-ii-vs-feyenoord/2ws07l#5781823",
-      "checked_at": "2026-12-01T10:36:07.945Z"
+      "checked_at": "2026-12-01T23:29:09.385Z"
     },
     {
       "match_id": "6461990",
@@ -403,39 +340,15 @@
       "stadium": "Stade du Pays de Charleroi",
       "country": "Belgium",
       "source_url": "https://www.fotmob.com/matches/sporting-charleroi-vs-sttruiden/3avu6d#6461990",
-      "checked_at": "2026-12-01T10:36:08.244Z"
+      "checked_at": "2026-12-01T23:29:09.450Z"
     },
     {
-      "match_id": "5881245",
-      "city": "Frankfurt am Main",
-      "stadium": "Deutsche Bank Park",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/werder-bremen-vs-eintracht-frankfurt/2tyzjo#5881245",
-      "checked_at": "2026-12-01T10:36:08.563Z"
-    },
-    {
-      "match_id": "5795553",
-      "city": "Nottingham, Nottinghamshire",
-      "stadium": "The City Ground",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/nottingham-forest-vs-brighton-hove-albion/3fzdi8#5795553",
-      "checked_at": "2026-12-01T10:36:08.734Z"
-    },
-    {
-      "match_id": "5803010",
-      "city": "Villeneuve d'Ascq",
-      "stadium": "Decathlon Arena - Stade Pierre-Mauroy",
-      "country": "France",
-      "source_url": "https://www.fotmob.com/matches/auxerre-vs-lille/2gax9w#5803010",
-      "checked_at": "2026-12-01T10:36:08.760Z"
-    },
-    {
-      "match_id": "5868160",
-      "city": "Villarreal",
-      "stadium": "Estadio de la Cerámica",
-      "country": "Spain",
-      "source_url": "https://www.fotmob.com/matches/real-sociedad-vs-villarreal/2wu0mj#5868160",
-      "checked_at": "2026-12-01T10:36:08.956Z"
+      "match_id": "5781823",
+      "city": "Tilburg",
+      "stadium": "Koning Willem II Stadion",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/willem-ii-vs-feyenoord/2ws07l#5781823",
+      "checked_at": "2026-12-01T23:29:09.492Z"
     },
     {
       "match_id": "5765972",
@@ -443,7 +356,31 @@
       "stadium": "Gradski Stadion",
       "country": "Croatia",
       "source_url": "https://www.fotmob.com/matches/slaven-vs-hajduk-split/14zyox#5765972",
-      "checked_at": "2026-12-01T10:36:09.010Z"
+      "checked_at": "2026-12-01T23:29:09.702Z"
+    },
+    {
+      "match_id": "5803010",
+      "city": "Villeneuve d'Ascq",
+      "stadium": "Decathlon Arena - Stade Pierre-Mauroy",
+      "country": "France",
+      "source_url": "https://www.fotmob.com/matches/auxerre-vs-lille/2gax9w#5803010",
+      "checked_at": "2026-12-01T23:29:10.020Z"
+    },
+    {
+      "match_id": "5881245",
+      "city": "Frankfurt am Main",
+      "stadium": "Deutsche Bank Park",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/werder-bremen-vs-eintracht-frankfurt/2tyzjo#5881245",
+      "checked_at": "2026-12-01T23:29:10.025Z"
+    },
+    {
+      "match_id": "5868160",
+      "city": "Villarreal",
+      "stadium": "Estadio de la Cerámica",
+      "country": "Spain",
+      "source_url": "https://www.fotmob.com/matches/real-sociedad-vs-villarreal/2wu0mj#5868160",
+      "checked_at": "2026-12-01T23:29:10.064Z"
     },
     {
       "match_id": "5781830",
@@ -451,23 +388,15 @@
       "stadium": "Sparta-Stadion Het Kasteel",
       "country": "Netherlands",
       "source_url": "https://www.fotmob.com/matches/nec-nijmegen-vs-sparta-rotterdam/2etzn7#5781830",
-      "checked_at": "2026-12-01T10:36:09.041Z"
+      "checked_at": "2026-12-01T23:29:10.213Z"
     },
     {
-      "match_id": "5781824",
-      "city": "Alkmaar",
-      "stadium": "AFAS Stadion",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/psv-eindhoven-vs-az-alkmaar/2xzyqf#5781824",
-      "checked_at": "2026-12-01T10:36:09.290Z"
-    },
-    {
-      "match_id": "5804059",
-      "city": "Katowice",
-      "stadium": "Arena Katowice",
-      "country": "Poland",
-      "source_url": "https://www.fotmob.com/matches/gks-katowice-vs-legia-warszawa/1bzqh9#5804059",
-      "checked_at": "2026-12-01T10:36:09.543Z"
+      "match_id": "5795553",
+      "city": "Nottingham, Nottinghamshire",
+      "stadium": "The City Ground",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/nottingham-forest-vs-brighton-hove-albion/3fzdi8#5795553",
+      "checked_at": "2026-12-01T23:29:10.268Z"
     },
     {
       "match_id": "5881747",
@@ -475,23 +404,15 @@
       "stadium": "Heinz von Heiden-Arena",
       "country": "Germany",
       "source_url": "https://www.fotmob.com/matches/hertha-bsc-vs-hannover-96/2pby5d#5881747",
-      "checked_at": "2026-12-01T10:36:09.794Z"
+      "checked_at": "2026-12-01T23:29:10.780Z"
     },
     {
-      "match_id": "6461989",
-      "city": "Antwerp (Anvers)",
-      "stadium": "Olympisch Stadion",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/genk-vs-beerschot/290atamf#6461989",
-      "checked_at": "2026-12-01T10:36:09.802Z"
-    },
-    {
-      "match_id": "5887692",
-      "city": "Braga",
-      "stadium": "Estádio Municipal de Braga",
-      "country": "Portugal",
-      "source_url": "https://www.fotmob.com/matches/braga-vs-arouca/6id0bjs#5887692",
-      "checked_at": "2026-12-01T10:36:09.961Z"
+      "match_id": "5804059",
+      "city": "Katowice",
+      "stadium": "Arena Katowice",
+      "country": "Poland",
+      "source_url": "https://www.fotmob.com/matches/gks-katowice-vs-legia-warszawa/1bzqh9#5804059",
+      "checked_at": "2026-12-01T23:29:10.788Z"
     },
     {
       "match_id": "5803009",
@@ -499,7 +420,15 @@
       "stadium": "Stade Bollaert-Delelis",
       "country": "France",
       "source_url": "https://www.fotmob.com/matches/lens-vs-le-havre/2s2oir#5803009",
-      "checked_at": "2026-12-01T10:36:10.077Z"
+      "checked_at": "2026-12-01T23:29:10.815Z"
+    },
+    {
+      "match_id": "5781824",
+      "city": "Alkmaar",
+      "stadium": "AFAS Stadion",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/psv-eindhoven-vs-az-alkmaar/2xzyqf#5781824",
+      "checked_at": "2026-12-01T23:29:10.843Z"
     },
     {
       "match_id": "5803012",
@@ -507,31 +436,15 @@
       "stadium": "Stade Louis-II",
       "country": "",
       "source_url": "https://www.fotmob.com/matches/angers-vs-monaco/2nxd12#5803012",
-      "checked_at": "2026-12-01T10:36:10.311Z"
+      "checked_at": "2026-12-01T23:29:10.921Z"
     },
     {
-      "match_id": "5881751",
-      "city": "Hamburg",
-      "stadium": "Millerntor-Stadion",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/st-pauli-vs-fc-heidenheim/2fvpjs2#5881751",
-      "checked_at": "2026-12-01T10:36:10.382Z"
-    },
-    {
-      "match_id": "5836972",
-      "city": "Burnley",
-      "stadium": "Turf Moor",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/burnley-vs-preston-north-end/2a268q#5836972",
-      "checked_at": "2026-12-01T10:36:10.390Z"
-    },
-    {
-      "match_id": "5881752",
-      "city": "Wolfsburg",
-      "stadium": "Volkswagen Arena",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/magdeburg-vs-wolfsburg/2d4fos#5881752",
-      "checked_at": "2026-12-01T10:36:10.528Z"
+      "match_id": "6461989",
+      "city": "Antwerp (Anvers)",
+      "stadium": "Olympisch Stadion",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/genk-vs-beerschot/290atamf#6461989",
+      "checked_at": "2026-12-01T23:29:10.992Z"
     },
     {
       "match_id": "5888130",
@@ -541,20 +454,12 @@
       "checked_at": "2026-11-26T23:29:49.370Z"
     },
     {
-      "match_id": "5853575",
-      "city": "Arad",
-      "stadium": "Stadionul Francisc von Neuman",
-      "country": "Romania",
-      "source_url": "https://www.fotmob.com/matches/fc-voluntari-vs-uta-arad/694gt9mx#5853575",
-      "checked_at": "2026-12-01T10:36:10.840Z"
-    },
-    {
-      "match_id": "5803017",
-      "city": "Troyes",
-      "stadium": "Stade de l'Aube",
-      "country": "France",
-      "source_url": "https://www.fotmob.com/matches/lyon-vs-troyes/3aytxt#5803017",
-      "checked_at": "2026-12-01T10:36:10.871Z"
+      "match_id": "5881751",
+      "city": "Hamburg",
+      "stadium": "Millerntor-Stadion",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/st-pauli-vs-fc-heidenheim/2fvpjs2#5881751",
+      "checked_at": "2026-12-01T23:29:11.314Z"
     },
     {
       "match_id": "5881746",
@@ -562,15 +467,63 @@
       "stadium": "Merck-Stadion am Böllenfalltor",
       "country": "Germany",
       "source_url": "https://www.fotmob.com/matches/darmstadt-vs-eintracht-braunschweig/2ovau5#5881746",
-      "checked_at": "2026-12-01T10:36:10.878Z"
+      "checked_at": "2026-12-01T23:29:11.449Z"
     },
     {
-      "match_id": "1000015045",
-      "city": "Šabac",
-      "stadium": "Stadion FK Mačva",
-      "country": "Serbia",
-      "source_url": "https://www.fotmob.com/matches/fk-radnik-surdulica-vs-macva-sabac/6q3kdjhh#1000015045",
-      "checked_at": "2026-12-01T10:36:11.018Z"
+      "match_id": "5887692",
+      "city": "Braga",
+      "stadium": "Estádio Municipal de Braga",
+      "country": "Portugal",
+      "source_url": "https://www.fotmob.com/matches/braga-vs-arouca/6id0bjs#5887692",
+      "checked_at": "2026-12-01T23:29:11.481Z"
+    },
+    {
+      "match_id": "5836972",
+      "city": "Burnley",
+      "stadium": "Turf Moor",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/burnley-vs-preston-north-end/2a268q#5836972",
+      "checked_at": "2026-12-01T23:29:11.615Z"
+    },
+    {
+      "match_id": "5881752",
+      "city": "Wolfsburg",
+      "stadium": "Volkswagen Arena",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/magdeburg-vs-wolfsburg/2d4fos#5881752",
+      "checked_at": "2026-12-01T23:29:11.686Z"
+    },
+    {
+      "match_id": "5881249",
+      "city": "Gelsenkirchen",
+      "stadium": "VELTINS-Arena",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/borussia-dortmund-vs-schalke-04/3atoxg#5881249",
+      "checked_at": "2026-12-01T23:29:11.733Z"
+    },
+    {
+      "match_id": "5803017",
+      "city": "Troyes",
+      "stadium": "Stade de l'Aube",
+      "country": "France",
+      "source_url": "https://www.fotmob.com/matches/lyon-vs-troyes/3aytxt#5803017",
+      "checked_at": "2026-12-01T23:29:11.872Z"
+    },
+    {
+      "match_id": "5804310",
+      "city": "Basel",
+      "stadium": "St. Jakob-Park",
+      "country": "Switzerland",
+      "source_url": "https://www.fotmob.com/matches/servette-vs-basel/37muz5#5804310",
+      "checked_at": "2026-12-01T23:29:11.901Z"
+    },
+    {
+      "match_id": "5853575",
+      "city": "Arad",
+      "stadium": "Stadionul Francisc von Neuman",
+      "country": "Romania",
+      "source_url": "https://www.fotmob.com/matches/fc-voluntari-vs-uta-arad/694gt9mx#5853575",
+      "checked_at": "2026-12-01T23:29:12.053Z"
     },
     {
       "match_id": "5987573",
@@ -587,28 +540,12 @@
       "checked_at": "2026-11-26T23:29:49.750Z"
     },
     {
-      "match_id": "5804310",
-      "city": "Basel",
-      "stadium": "St. Jakob-Park",
-      "country": "Switzerland",
-      "source_url": "https://www.fotmob.com/matches/servette-vs-basel/37muz5#5804310",
-      "checked_at": "2026-12-01T10:36:11.378Z"
-    },
-    {
-      "match_id": "5881249",
-      "city": "Gelsenkirchen",
-      "stadium": "VELTINS-Arena",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/borussia-dortmund-vs-schalke-04/3atoxg#5881249",
-      "checked_at": "2026-12-01T10:36:11.455Z"
-    },
-    {
-      "match_id": "5739561",
-      "city": "Brøndby",
-      "stadium": "Brøndby Stadion",
-      "country": "Denmark",
-      "source_url": "https://www.fotmob.com/matches/ob-vs-brondby-if/2e4s70#5739561",
-      "checked_at": "2026-12-01T10:36:11.463Z"
+      "match_id": "1000015045",
+      "city": "Šabac",
+      "stadium": "Stadion FK Mačva",
+      "country": "Serbia",
+      "source_url": "https://www.fotmob.com/matches/fk-radnik-surdulica-vs-macva-sabac/6q3kdjhh#1000015045",
+      "checked_at": "2026-12-01T23:29:12.627Z"
     },
     {
       "match_id": "5804061",
@@ -616,15 +553,7 @@
       "stadium": "Stadion Miejski",
       "country": "Poland",
       "source_url": "https://www.fotmob.com/matches/jagiellonia-biaystok-vs-piast-gliwice/toqn1#5804061",
-      "checked_at": "2026-12-01T10:36:11.473Z"
-    },
-    {
-      "match_id": "5772237",
-      "city": "Košice",
-      "stadium": "Košická futbalová aréna",
-      "country": "Slovakia",
-      "source_url": "https://www.fotmob.com/matches/zeleziarne-podbrezova-vs-fc-kosice/60vs6acp#5772237",
-      "checked_at": "2026-12-01T10:36:11.806Z"
+      "checked_at": "2026-12-01T23:29:12.632Z"
     },
     {
       "match_id": "6461988",
@@ -632,7 +561,15 @@
       "stadium": "Bosuilstadion",
       "country": "Belgium",
       "source_url": "https://www.fotmob.com/matches/oh-leuven-vs-royal-antwerp/156ovh#6461988",
-      "checked_at": "2026-12-01T10:36:11.917Z"
+      "checked_at": "2026-12-01T23:29:12.802Z"
+    },
+    {
+      "match_id": "5739561",
+      "city": "Brøndby",
+      "stadium": "Brøndby Stadion",
+      "country": "Denmark",
+      "source_url": "https://www.fotmob.com/matches/ob-vs-brondby-if/2e4s70#5739561",
+      "checked_at": "2026-12-01T23:29:12.976Z"
     },
     {
       "match_id": "5868575",
@@ -640,23 +577,15 @@
       "stadium": "Estadi Municipal de Montilivi",
       "country": "Spain",
       "source_url": "https://www.fotmob.com/matches/girona-vs-real-valladolid/2olljb#5868575",
-      "checked_at": "2026-12-01T10:36:11.946Z"
+      "checked_at": "2026-12-01T23:29:13.052Z"
     },
     {
-      "match_id": "5868155",
-      "city": "Getafe",
-      "stadium": "Estadio Coliseum",
-      "country": "Spain",
-      "source_url": "https://www.fotmob.com/matches/getafe-vs-valencia/2uos8v#5868155",
-      "checked_at": "2026-12-01T10:36:12.004Z"
-    },
-    {
-      "match_id": "5868574",
-      "city": "Córdoba",
-      "stadium": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
-      "country": "Spain",
-      "source_url": "https://www.fotmob.com/matches/cordoba-vs-las-palmas/25w6e2#5868574",
-      "checked_at": "2026-12-01T10:36:12.061Z"
+      "match_id": "5772237",
+      "city": "Košice",
+      "stadium": "Košická futbalová aréna",
+      "country": "Slovakia",
+      "source_url": "https://www.fotmob.com/matches/zeleziarne-podbrezova-vs-fc-kosice/60vs6acp#5772237",
+      "checked_at": "2026-12-01T23:29:13.150Z"
     },
     {
       "match_id": "5739565",
@@ -664,39 +593,23 @@
       "stadium": "Hybel Arena Horsens",
       "country": "Denmark",
       "source_url": "https://www.fotmob.com/matches/fc-kobenhavn-vs-ac-horsens/2qo615#5739565",
-      "checked_at": "2026-12-01T10:36:12.286Z"
+      "checked_at": "2026-12-01T23:29:13.185Z"
     },
     {
-      "match_id": "5836983",
-      "city": "Blackburn, Lancashire",
-      "stadium": "Ewood Park",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/blackburn-rovers-vs-norwich-city/2ty70n#5836983",
-      "checked_at": "2026-12-01T10:36:12.495Z"
+      "match_id": "5868574",
+      "city": "Córdoba",
+      "stadium": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+      "country": "Spain",
+      "source_url": "https://www.fotmob.com/matches/cordoba-vs-las-palmas/25w6e2#5868574",
+      "checked_at": "2026-12-01T23:29:13.345Z"
     },
     {
-      "match_id": "5836986",
-      "city": "Swansea",
-      "stadium": "Swansea.com Stadium",
-      "country": "Wales",
-      "source_url": "https://www.fotmob.com/matches/bolton-wanderers-vs-swansea-city/2ukt6a#5836986",
-      "checked_at": "2026-12-01T10:36:12.557Z"
-    },
-    {
-      "match_id": "5793997",
-      "city": "Edinburgh",
-      "stadium": "Easter Road Stadium",
-      "country": "Scotland",
-      "source_url": "https://www.fotmob.com/matches/rangers-vs-hibernian/2x7pd8#5793997",
-      "checked_at": "2026-12-01T10:36:12.565Z"
-    },
-    {
-      "match_id": "6106419",
-      "city": "Stavanger",
-      "stadium": "Lyse Arena",
-      "country": "Norway",
-      "source_url": "https://www.fotmob.com/matches/viking-vs-feyenoord/2w94o3#6106419",
-      "checked_at": "2026-12-01T10:36:12.697Z"
+      "match_id": "5832967",
+      "city": "Wijdewormer",
+      "stadium": "AFAS Trainingscomplex",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/top-oss-vs-jong-az-alkmaar/311hpai2#5832967",
+      "checked_at": "2026-12-01T23:29:13.526Z"
     },
     {
       "match_id": "5749772",
@@ -704,7 +617,31 @@
       "stadium": "Stadio Artemio Franchi",
       "country": "Italy",
       "source_url": "https://www.fotmob.com/matches/cagliari-vs-fiorentina/2eov63#5749772",
-      "checked_at": "2026-12-01T10:36:12.719Z"
+      "checked_at": "2026-12-01T23:29:13.554Z"
+    },
+    {
+      "match_id": "5868155",
+      "city": "Getafe",
+      "stadium": "Estadio Coliseum",
+      "country": "Spain",
+      "source_url": "https://www.fotmob.com/matches/getafe-vs-valencia/2uos8v#5868155",
+      "checked_at": "2026-12-01T23:29:13.602Z"
+    },
+    {
+      "match_id": "5836986",
+      "city": "Swansea",
+      "stadium": "Swansea.com Stadium",
+      "country": "Wales",
+      "source_url": "https://www.fotmob.com/matches/bolton-wanderers-vs-swansea-city/2ukt6a#5836986",
+      "checked_at": "2026-12-01T23:29:13.856Z"
+    },
+    {
+      "match_id": "5836983",
+      "city": "Blackburn, Lancashire",
+      "stadium": "Ewood Park",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/blackburn-rovers-vs-norwich-city/2ty70n#5836983",
+      "checked_at": "2026-12-01T23:29:14.016Z"
     },
     {
       "match_id": "5836985",
@@ -712,7 +649,15 @@
       "stadium": "MATRADE Loftus Road",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/wolverhampton-wanderers-vs-queens-park-rangers/2wxn07#5836985",
-      "checked_at": "2026-12-01T10:36:12.758Z"
+      "checked_at": "2026-12-01T23:29:14.025Z"
+    },
+    {
+      "match_id": "6106419",
+      "city": "Stavanger",
+      "stadium": "Lyse Arena",
+      "country": "Norway",
+      "source_url": "https://www.fotmob.com/matches/viking-vs-feyenoord/2w94o3#6106419",
+      "checked_at": "2026-12-01T23:29:14.092Z"
     },
     {
       "match_id": "5836982",
@@ -720,39 +665,15 @@
       "stadium": "St. Andrew's @ Knighthead Park",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/birmingham-city-vs-watford/2tmayz#5836982",
-      "checked_at": "2026-12-01T10:36:12.946Z"
+      "checked_at": "2026-12-01T23:29:14.135Z"
     },
     {
-      "match_id": "6106241",
-      "city": "München",
-      "stadium": "Allianz Arena",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/slavia-prague-vs-bayern-munchen/2kbsdy#6106241",
-      "checked_at": "2026-12-01T10:36:13.035Z"
-    },
-    {
-      "match_id": "6106282",
-      "city": "Birmingham",
-      "stadium": "Villa Park",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/paris-saint-germain-vs-aston-villa/3c9nwd#6106282",
-      "checked_at": "2026-12-01T10:36:13.045Z"
-    },
-    {
-      "match_id": "5836990",
-      "city": "Derby",
-      "stadium": "Pride Park Stadium",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/bristol-city-vs-derby-county/2uyqui#5836990",
-      "checked_at": "2026-12-01T10:36:13.229Z"
-    },
-    {
-      "match_id": "5836993",
-      "city": "Southampton, Hampshire",
-      "stadium": "St. Mary's Stadium",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/burnley-vs-southampton/2als17#5836993",
-      "checked_at": "2026-12-01T10:36:13.258Z"
+      "match_id": "5793997",
+      "city": "Edinburgh",
+      "stadium": "Easter Road Stadium",
+      "country": "Scotland",
+      "source_url": "https://www.fotmob.com/matches/rangers-vs-hibernian/2x7pd8#5793997",
+      "checked_at": "2026-12-01T23:29:14.271Z"
     },
     {
       "match_id": "6106395",
@@ -760,15 +681,23 @@
       "stadium": "Štadión Tehelné pole",
       "country": "Slovakia",
       "source_url": "https://www.fotmob.com/matches/slovan-bratislava-vs-shakhtar-donetsk/21ts92#6106395",
-      "checked_at": "2026-12-01T10:36:13.430Z"
+      "checked_at": "2026-12-01T23:29:14.516Z"
     },
     {
-      "match_id": "6106302",
-      "city": "Eindhoven",
-      "stadium": "Philips Stadion",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/psv-eindhoven-vs-atletico-madrid/2ueh59#6106302",
-      "checked_at": "2026-12-01T10:36:13.494Z"
+      "match_id": "6106282",
+      "city": "Birmingham",
+      "stadium": "Villa Park",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/paris-saint-germain-vs-aston-villa/3c9nwd#6106282",
+      "checked_at": "2026-12-01T23:29:14.530Z"
+    },
+    {
+      "match_id": "6106241",
+      "city": "München",
+      "stadium": "Allianz Arena",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/slavia-prague-vs-bayern-munchen/2kbsdy#6106241",
+      "checked_at": "2026-12-01T23:29:14.556Z"
     },
     {
       "match_id": "6106399",
@@ -776,39 +705,23 @@
       "stadium": "MHPArena",
       "country": "Germany",
       "source_url": "https://www.fotmob.com/matches/lille-vs-vfb-stuttgart/2yfr5h#6106399",
-      "checked_at": "2026-12-01T10:36:13.697Z"
+      "checked_at": "2026-12-01T23:29:14.672Z"
     },
     {
-      "match_id": "6112340",
-      "city": "Białystok",
-      "stadium": "Chorten Arena",
-      "country": "Poland",
-      "source_url": "https://www.fotmob.com/matches/jagiellonia-biaystok-vs-crystal-palace/15c8la#6112340",
-      "checked_at": "2026-12-01T10:36:13.727Z"
+      "match_id": "5836993",
+      "city": "Southampton, Hampshire",
+      "stadium": "St. Mary's Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/burnley-vs-southampton/2als17#5836993",
+      "checked_at": "2026-12-01T23:29:14.835Z"
     },
     {
-      "match_id": "6112313",
-      "city": "Bruxelles (Brussel)",
-      "stadium": "Lotto Park",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/hoffenheim-vs-anderlecht/2cn28e#6112313",
-      "checked_at": "2026-12-01T10:36:13.793Z"
-    },
-    {
-      "match_id": "6112396",
-      "city": "Freiburg im Breisgau",
-      "stadium": "Europa-Park Stadion",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/freiburg-vs-panathinaikos/2uj7qf#6112396",
-      "checked_at": "2026-12-01T10:36:13.872Z"
-    },
-    {
-      "match_id": "6112403",
-      "city": "København",
-      "stadium": "Parken",
-      "country": "Denmark",
-      "source_url": "https://www.fotmob.com/matches/lugano-vs-fc-kobenhavn/26z56f#6112403",
-      "checked_at": "2026-12-01T10:36:13.942Z"
+      "match_id": "5836990",
+      "city": "Derby",
+      "stadium": "Pride Park Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/bristol-city-vs-derby-county/2uyqui#5836990",
+      "checked_at": "2026-12-01T23:29:14.925Z"
     },
     {
       "match_id": "6106247",
@@ -816,7 +729,39 @@
       "stadium": "Anfield",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/liverpool-vs-fc-porto/2t1qoh#6106247",
-      "checked_at": "2026-12-01T10:36:14.189Z"
+      "checked_at": "2026-12-01T23:29:15.047Z"
+    },
+    {
+      "match_id": "6112396",
+      "city": "Freiburg im Breisgau",
+      "stadium": "Europa-Park Stadion",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/freiburg-vs-panathinaikos/2uj7qf#6112396",
+      "checked_at": "2026-12-01T23:29:15.293Z"
+    },
+    {
+      "match_id": "6112403",
+      "city": "København",
+      "stadium": "Parken",
+      "country": "Denmark",
+      "source_url": "https://www.fotmob.com/matches/lugano-vs-fc-kobenhavn/26z56f#6112403",
+      "checked_at": "2026-12-01T23:29:15.430Z"
+    },
+    {
+      "match_id": "6106302",
+      "city": "Eindhoven",
+      "stadium": "Philips Stadion",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/psv-eindhoven-vs-atletico-madrid/2ueh59#6106302",
+      "checked_at": "2026-12-01T23:29:15.551Z"
+    },
+    {
+      "match_id": "6112313",
+      "city": "Bruxelles (Brussel)",
+      "stadium": "Lotto Park",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/hoffenheim-vs-anderlecht/2cn28e#6112313",
+      "checked_at": "2026-12-01T23:29:15.613Z"
     },
     {
       "match_id": "6112550",
@@ -824,7 +769,15 @@
       "stadium": "Mikheil Meskhis sakhelobis Stadioni",
       "country": "Georgia",
       "source_url": "https://www.fotmob.com/matches/fk-crvena-zvezda-vs-iberia-1999/1ix4zau2#6112550",
-      "checked_at": "2026-12-01T10:36:14.270Z"
+      "checked_at": "2026-12-01T23:29:15.619Z"
+    },
+    {
+      "match_id": "6112340",
+      "city": "Białystok",
+      "stadium": "Chorten Arena",
+      "country": "Poland",
+      "source_url": "https://www.fotmob.com/matches/jagiellonia-biaystok-vs-crystal-palace/15c8la#6112340",
+      "checked_at": "2026-12-01T23:29:15.630Z"
     },
     {
       "match_id": "6112259",
@@ -832,7 +785,7 @@
       "stadium": "Groupama Stadium",
       "country": "France",
       "source_url": "https://www.fotmob.com/matches/union-stgilloise-vs-lyon/2ljprp#6112259",
-      "checked_at": "2026-12-01T10:36:14.371Z"
+      "checked_at": "2026-12-01T23:29:15.920Z"
     },
     {
       "match_id": "6112273",
@@ -840,31 +793,7 @@
       "stadium": "Estadio Municipal de Anoeta",
       "country": "Spain",
       "source_url": "https://www.fotmob.com/matches/real-sociedad-vs-torreense/b99g5i2#6112273",
-      "checked_at": "2026-12-01T10:36:14.465Z"
-    },
-    {
-      "match_id": "6112420",
-      "city": "Falmer, East Sussex",
-      "stadium": "American Express Stadium",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/monaco-vs-brighton-hove-albion/3bh9za#6112420",
-      "checked_at": "2026-12-01T10:36:14.544Z"
-    },
-    {
-      "match_id": "6112489",
-      "city": "Sint-Truiden (St.-Trond)",
-      "stadium": "Daio Wasabi Stayen Stadium",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/ajax-vs-sttruiden/2uvzmm#6112489",
-      "checked_at": "2026-12-01T10:36:14.674Z"
-    },
-    {
-      "match_id": "6112264",
-      "city": "Alkmaar",
-      "stadium": "AFAS Stadion",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/sturm-graz-vs-az-alkmaar/3dzxgz#6112264",
-      "checked_at": "2026-12-01T10:36:14.692Z"
+      "checked_at": "2026-12-01T23:29:16.038Z"
     },
     {
       "match_id": "6112295",
@@ -872,7 +801,31 @@
       "stadium": "Red Bull Arena",
       "country": "Austria",
       "source_url": "https://www.fotmob.com/matches/salzburg-vs-sparta-prague/3e7b4x#6112295",
-      "checked_at": "2026-12-01T10:36:14.830Z"
+      "checked_at": "2026-12-01T23:29:16.082Z"
+    },
+    {
+      "match_id": "6112420",
+      "city": "Falmer, East Sussex",
+      "stadium": "American Express Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/monaco-vs-brighton-hove-albion/3bh9za#6112420",
+      "checked_at": "2026-12-01T23:29:16.208Z"
+    },
+    {
+      "match_id": "6112264",
+      "city": "Alkmaar",
+      "stadium": "AFAS Stadion",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/sturm-graz-vs-az-alkmaar/3dzxgz#6112264",
+      "checked_at": "2026-12-01T23:29:16.312Z"
+    },
+    {
+      "match_id": "5832990",
+      "city": "Wijdewormer",
+      "stadium": "AFAS Trainingscomplex",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/nac-breda-vs-jong-az-alkmaar/31o3394k#5832990",
+      "checked_at": "2026-12-01T23:29:16.476Z"
     },
     {
       "match_id": "5987579",
@@ -882,12 +835,12 @@
       "checked_at": "2026-11-26T23:29:53.895Z"
     },
     {
-      "match_id": "5832990",
-      "city": "Wijdewormer",
-      "stadium": "AFAS Trainingscomplex",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/nac-breda-vs-jong-az-alkmaar/31o3394k#5832990",
-      "checked_at": "2026-12-01T10:36:14.897Z"
+      "match_id": "5881254",
+      "city": "Hamburg",
+      "stadium": "Volksparkstadion",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/hamburger-sv-vs-schalke-04/3au4cg#5881254",
+      "checked_at": "2026-12-01T23:29:16.724Z"
     },
     {
       "match_id": "5804070",
@@ -895,7 +848,15 @@
       "stadium": "Stadion Miejski Legii Warszawa im. Marszałka Józefa Piłsudskiego",
       "country": "Poland",
       "source_url": "https://www.fotmob.com/matches/pogon-szczecin-vs-legia-warszawa/2azq1p#5804070",
-      "checked_at": "2026-12-01T10:36:15.151Z"
+      "checked_at": "2026-12-01T23:29:16.824Z"
+    },
+    {
+      "match_id": "6112489",
+      "city": "Sint-Truiden (St.-Trond)",
+      "stadium": "Daio Wasabi Stayen Stadium",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/ajax-vs-sttruiden/2uvzmm#6112489",
+      "checked_at": "2026-12-01T23:29:16.840Z"
     },
     {
       "match_id": "5811830",
@@ -903,31 +864,7 @@
       "stadium": "Cegeka Arena",
       "country": "Belgium",
       "source_url": "https://www.fotmob.com/matches/oh-leuven-vs-genk/156fsr#5811830",
-      "checked_at": "2026-12-01T10:36:15.220Z"
-    },
-    {
-      "match_id": "5881758",
-      "city": "Kiel",
-      "stadium": "Holstein-Stadion",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/holstein-kiel-vs-hannover-96/2p1hqd#5881758",
-      "checked_at": "2026-12-01T10:36:15.326Z"
-    },
-    {
-      "match_id": "5881254",
-      "city": "Hamburg",
-      "stadium": "Volksparkstadion",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/hamburger-sv-vs-schalke-04/3au4cg#5881254",
-      "checked_at": "2026-12-01T10:36:15.439Z"
-    },
-    {
-      "match_id": "5887699",
-      "city": "Viseu",
-      "stadium": "Estádio Municipal do Fontelo",
-      "country": "Portugal",
-      "source_url": "https://www.fotmob.com/matches/academico-viseu-vs-arouca/5vcjyre#5887699",
-      "checked_at": "2026-12-01T10:36:15.449Z"
+      "checked_at": "2026-12-01T23:29:16.856Z"
     },
     {
       "match_id": "5836995",
@@ -935,15 +872,23 @@
       "stadium": "Toughsheet Community Stadium",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/bolton-wanderers-vs-wrexham/2ssnz5#5836995",
-      "checked_at": "2026-12-01T10:36:15.642Z"
+      "checked_at": "2026-12-01T23:29:16.960Z"
     },
     {
-      "match_id": "5881755",
-      "city": "Braunschweig",
-      "stadium": "Eintracht-Stadion",
+      "match_id": "5887699",
+      "city": "Viseu",
+      "stadium": "Estádio Municipal do Fontelo",
+      "country": "Portugal",
+      "source_url": "https://www.fotmob.com/matches/academico-viseu-vs-arouca/5vcjyre#5887699",
+      "checked_at": "2026-12-01T23:29:17.202Z"
+    },
+    {
+      "match_id": "5881758",
+      "city": "Kiel",
+      "stadium": "Holstein-Stadion",
       "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/karlsruher-sc-vs-eintracht-braunschweig/2p82kk#5881755",
-      "checked_at": "2026-12-01T10:36:15.832Z"
+      "source_url": "https://www.fotmob.com/matches/holstein-kiel-vs-hannover-96/2p1hqd#5881758",
+      "checked_at": "2026-12-01T23:29:17.225Z"
     },
     {
       "match_id": "5837001",
@@ -951,7 +896,7 @@
       "stadium": "MATRADE Loftus Road",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/watford-vs-queens-park-rangers/3ayekg#5837001",
-      "checked_at": "2026-12-01T10:36:15.904Z"
+      "checked_at": "2026-12-01T23:29:17.353Z"
     },
     {
       "match_id": "5881757",
@@ -959,7 +904,15 @@
       "stadium": "Olympiastadion Berlin",
       "country": "Germany",
       "source_url": "https://www.fotmob.com/matches/hertha-bsc-vs-darmstadt/28gg96#5881757",
-      "checked_at": "2026-12-01T10:36:15.910Z"
+      "checked_at": "2026-12-01T23:29:17.358Z"
+    },
+    {
+      "match_id": "5881755",
+      "city": "Braunschweig",
+      "stadium": "Eintracht-Stadion",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/karlsruher-sc-vs-eintracht-braunschweig/2p82kk#5881755",
+      "checked_at": "2026-12-01T23:29:17.432Z"
     },
     {
       "match_id": "5973027",
@@ -969,44 +922,20 @@
       "checked_at": "2026-11-26T23:29:55.016Z"
     },
     {
-      "match_id": "5837004",
-      "city": "London",
-      "stadium": "London Stadium",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/bristol-city-vs-west-ham-united/2ev37n#5837004",
-      "checked_at": "2026-12-01T10:36:16.263Z"
-    },
-    {
       "match_id": "5837002",
       "city": "Sheffield",
       "stadium": "Bramall Lane",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/burnley-vs-sheffield-united/2cid6h#5837002",
-      "checked_at": "2026-12-01T10:36:16.268Z"
+      "checked_at": "2026-12-01T23:29:17.779Z"
     },
     {
-      "match_id": "5749781",
-      "city": "Cagliari",
-      "stadium": "Unipol Domus",
-      "country": "Italy",
-      "source_url": "https://www.fotmob.com/matches/venezia-vs-cagliari/2868xc#5749781",
-      "checked_at": "2026-12-01T10:36:16.353Z"
-    },
-    {
-      "match_id": "5836996",
-      "city": "Cardiff (Caerdydd)",
-      "stadium": "Cardiff City Stadium",
-      "country": "Wales",
-      "source_url": "https://www.fotmob.com/matches/cardiff-city-vs-southampton/2c4nkp#5836996",
-      "checked_at": "2026-12-01T10:36:16.380Z"
-    },
-    {
-      "match_id": "5811832",
-      "city": "Kortrijk",
-      "stadium": "Guldensporenstadion",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/lommel-vs-kortrijk/1xg6jc#5811832",
-      "checked_at": "2026-12-01T10:36:16.422Z"
+      "match_id": "5837004",
+      "city": "London",
+      "stadium": "London Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/bristol-city-vs-west-ham-united/2ev37n#5837004",
+      "checked_at": "2026-12-01T23:29:17.843Z"
     },
     {
       "match_id": "5795562",
@@ -1014,63 +943,15 @@
       "stadium": "Anfield",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/leeds-united-vs-liverpool/2f6tdb#5795562",
-      "checked_at": "2026-12-01T10:36:16.475Z"
+      "checked_at": "2026-12-01T23:29:17.876Z"
     },
     {
-      "match_id": "5836999",
-      "city": "Portsmouth",
-      "stadium": "Fratton Park",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/portsmouth-vs-birmingham-city/2f9dtu#5836999",
-      "checked_at": "2026-12-01T10:36:16.811Z"
-    },
-    {
-      "match_id": "5795561",
-      "city": "Ipswich, Suffolk",
-      "stadium": "Portman Road",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/ipswich-town-vs-newcastle-united/3d1a38#5795561",
-      "checked_at": "2026-12-01T10:36:16.833Z"
-    },
-    {
-      "match_id": "5836994",
-      "city": "Blackburn, Lancashire",
-      "stadium": "Ewood Park",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/blackburn-rovers-vs-derby-county/2xi6v0#5836994",
-      "checked_at": "2026-12-01T10:36:16.916Z"
-    },
-    {
-      "match_id": "5846046",
-      "city": "Innsbruck",
-      "stadium": "Tivoli Stadion Tirol",
-      "country": "Austria",
-      "source_url": "https://www.fotmob.com/matches/wsg-tirol-vs-altach/13zyqz#5846046",
-      "checked_at": "2026-12-01T10:36:17.011Z"
-    },
-    {
-      "match_id": "5765978",
-      "city": "Koprivnica",
-      "stadium": "Gradski Stadion",
-      "country": "Croatia",
-      "source_url": "https://www.fotmob.com/matches/slaven-vs-rudes/88s7gmu#5765978",
-      "checked_at": "2026-12-01T10:36:17.160Z"
-    },
-    {
-      "match_id": "5811834",
-      "city": "La Louvière",
-      "stadium": "Easi Arena",
+      "match_id": "5811832",
+      "city": "Kortrijk",
+      "stadium": "Guldensporenstadion",
       "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/royal-antwerp-vs-raal-la-louviere/9mx3p0tz#5811834",
-      "checked_at": "2026-12-01T10:36:17.288Z"
-    },
-    {
-      "match_id": "5881251",
-      "city": "Mönchengladbach",
-      "stadium": "ista-Borussia-Park",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/borussia-monchengladbach-vs-eintracht-frankfurt/36cirf#5881251",
-      "checked_at": "2026-12-01T10:36:17.402Z"
+      "source_url": "https://www.fotmob.com/matches/lommel-vs-kortrijk/1xg6jc#5811832",
+      "checked_at": "2026-12-01T23:29:17.916Z"
     },
     {
       "match_id": "1000015533",
@@ -1078,39 +959,79 @@
       "stadium": "Stade du Pairay",
       "country": "Belgium",
       "source_url": "https://www.fotmob.com/matches/rfc-seraing-vs-beerschot/3ficyrqc#1000015533",
-      "checked_at": "2026-12-01T10:36:17.485Z"
+      "checked_at": "2026-12-01T23:29:18.363Z"
     },
     {
-      "match_id": "5781838",
-      "city": null,
-      "stadium": "De Grolsch Veste",
-      "country": "",
-      "source_url": "https://www.fotmob.com/matches/fc-twente-vs-sparta-rotterdam/2gc14j#5781838",
-      "checked_at": "2026-12-01T10:36:17.626Z"
+      "match_id": "5836999",
+      "city": "Portsmouth",
+      "stadium": "Fratton Park",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/portsmouth-vs-birmingham-city/2f9dtu#5836999",
+      "checked_at": "2026-12-01T23:29:18.399Z"
     },
     {
-      "match_id": "1000015532",
-      "city": "Boussu",
-      "stadium": "Stade Robert Urbain",
+      "match_id": "5795561",
+      "city": "Ipswich, Suffolk",
+      "stadium": "Portman Road",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/ipswich-town-vs-newcastle-united/3d1a38#5795561",
+      "checked_at": "2026-12-01T23:29:18.415Z"
+    },
+    {
+      "match_id": "5836994",
+      "city": "Blackburn, Lancashire",
+      "stadium": "Ewood Park",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/blackburn-rovers-vs-derby-county/2xi6v0#5836994",
+      "checked_at": "2026-12-01T23:29:18.425Z"
+    },
+    {
+      "match_id": "5749781",
+      "city": "Cagliari",
+      "stadium": "Unipol Domus",
+      "country": "Italy",
+      "source_url": "https://www.fotmob.com/matches/venezia-vs-cagliari/2868xc#5749781",
+      "checked_at": "2026-12-01T23:29:18.474Z"
+    },
+    {
+      "match_id": "5836996",
+      "city": "Cardiff (Caerdydd)",
+      "stadium": "Cardiff City Stadium",
+      "country": "Wales",
+      "source_url": "https://www.fotmob.com/matches/cardiff-city-vs-southampton/2c4nkp#5836996",
+      "checked_at": "2026-12-01T23:29:18.508Z"
+    },
+    {
+      "match_id": "5811834",
+      "city": "La Louvière",
+      "stadium": "Easi Arena",
       "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/francs-borains-vs-patro-eisden/vpglgwx#1000015532",
-      "checked_at": "2026-12-01T10:36:17.706Z"
+      "source_url": "https://www.fotmob.com/matches/royal-antwerp-vs-raal-la-louviere/9mx3p0tz#5811834",
+      "checked_at": "2026-12-01T23:29:18.880Z"
     },
     {
-      "match_id": "5803021",
-      "city": "Le Havre",
-      "stadium": "Stade CMA CGM Océane",
-      "country": "France",
-      "source_url": "https://www.fotmob.com/matches/le-mans-vs-le-havre/2t3pqw#5803021",
-      "checked_at": "2026-12-01T10:36:17.842Z"
+      "match_id": "5846046",
+      "city": "Innsbruck",
+      "stadium": "Tivoli Stadion Tirol",
+      "country": "Austria",
+      "source_url": "https://www.fotmob.com/matches/wsg-tirol-vs-altach/13zyqz#5846046",
+      "checked_at": "2026-12-01T23:29:18.911Z"
     },
     {
-      "match_id": "5868587",
-      "city": "Las Palmas de Gran Canaria",
-      "stadium": "Estadio de Gran Canaria",
-      "country": "Spain",
-      "source_url": "https://www.fotmob.com/matches/las-palmas-vs-celta-fortuna/6n467rn#5868587",
-      "checked_at": "2026-12-01T10:36:17.895Z"
+      "match_id": "5881251",
+      "city": "Mönchengladbach",
+      "stadium": "ista-Borussia-Park",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/borussia-monchengladbach-vs-eintracht-frankfurt/36cirf#5881251",
+      "checked_at": "2026-12-01T23:29:18.941Z"
+    },
+    {
+      "match_id": "5765978",
+      "city": "Koprivnica",
+      "stadium": "Gradski Stadion",
+      "country": "Croatia",
+      "source_url": "https://www.fotmob.com/matches/slaven-vs-rudes/88s7gmu#5765978",
+      "checked_at": "2026-12-01T23:29:18.947Z"
     },
     {
       "match_id": "5868589",
@@ -1118,47 +1039,31 @@
       "stadium": "Estadio Municipal Carlos Tartiere",
       "country": "Spain",
       "source_url": "https://www.fotmob.com/matches/real-oviedo-vs-real-sociedad-b/6o55zh3#5868589",
-      "checked_at": "2026-12-01T10:36:17.995Z"
+      "checked_at": "2026-12-01T23:29:18.960Z"
     },
     {
-      "match_id": "5881761",
-      "city": "Osnabrück",
-      "stadium": "Stadion an der Bremer Brücke",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/st-pauli-vs-vfl-osnabruck/2noimj#5881761",
-      "checked_at": "2026-12-01T10:36:18.187Z"
+      "match_id": "5781838",
+      "city": null,
+      "stadium": "De Grolsch Veste",
+      "country": "",
+      "source_url": "https://www.fotmob.com/matches/fc-twente-vs-sparta-rotterdam/2gc14j#5781838",
+      "checked_at": "2026-12-01T23:29:19.052Z"
     },
     {
-      "match_id": "5781834",
-      "city": "Eindhoven",
-      "stadium": "Philips Stadion",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/telstar-vs-psv-eindhoven/1vh05l#5781834",
-      "checked_at": "2026-12-01T10:36:18.287Z"
-    },
-    {
-      "match_id": "5881756",
-      "city": "Fürth",
-      "stadium": "Sportpark Ronhof Thomas Sommer",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/greuther-furth-vs-wolfsburg/2etzq6#5881756",
-      "checked_at": "2026-12-01T10:36:18.356Z"
-    },
-    {
-      "match_id": "5811827",
-      "city": "Bruxelles (Brussel)",
-      "stadium": "Lotto Park",
+      "match_id": "1000015532",
+      "city": "Boussu",
+      "stadium": "Stade Robert Urbain",
       "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/anderlecht-vs-sporting-charleroi/2v8co5#5811827",
-      "checked_at": "2026-12-01T10:36:18.446Z"
+      "source_url": "https://www.fotmob.com/matches/francs-borains-vs-patro-eisden/vpglgwx#1000015532",
+      "checked_at": "2026-12-01T23:29:19.352Z"
     },
     {
-      "match_id": "5881754",
-      "city": "Bochum",
-      "stadium": "Ruhrstadion",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/bochum-vs-fc-heidenheim/2iwjif3#5881754",
-      "checked_at": "2026-12-01T10:36:18.495Z"
+      "match_id": "5803021",
+      "city": "Le Havre",
+      "stadium": "Stade CMA CGM Océane",
+      "country": "France",
+      "source_url": "https://www.fotmob.com/matches/le-mans-vs-le-havre/2t3pqw#5803021",
+      "checked_at": "2026-12-01T23:29:19.364Z"
     },
     {
       "match_id": "5804069",
@@ -1166,7 +1071,55 @@
       "stadium": "EXBUD Arena",
       "country": "Poland",
       "source_url": "https://www.fotmob.com/matches/jagiellonia-biaystok-vs-korona-kielce/uzoxg#5804069",
-      "checked_at": "2026-12-01T10:36:18.563Z"
+      "checked_at": "2026-12-01T23:29:19.433Z"
+    },
+    {
+      "match_id": "5781834",
+      "city": "Eindhoven",
+      "stadium": "Philips Stadion",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/telstar-vs-psv-eindhoven/1vh05l#5781834",
+      "checked_at": "2026-12-01T23:29:19.497Z"
+    },
+    {
+      "match_id": "5868587",
+      "city": "Las Palmas de Gran Canaria",
+      "stadium": "Estadio de Gran Canaria",
+      "country": "Spain",
+      "source_url": "https://www.fotmob.com/matches/las-palmas-vs-celta-fortuna/6n467rn#5868587",
+      "checked_at": "2026-12-01T23:29:19.611Z"
+    },
+    {
+      "match_id": "5881756",
+      "city": "Fürth",
+      "stadium": "Sportpark Ronhof Thomas Sommer",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/greuther-furth-vs-wolfsburg/2etzq6#5881756",
+      "checked_at": "2026-12-01T23:29:19.820Z"
+    },
+    {
+      "match_id": "5881754",
+      "city": "Bochum",
+      "stadium": "Ruhrstadion",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/bochum-vs-fc-heidenheim/2iwjif3#5881754",
+      "checked_at": "2026-12-01T23:29:19.905Z"
+    },
+    {
+      "match_id": "5811827",
+      "city": "Bruxelles (Brussel)",
+      "stadium": "Lotto Park",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/anderlecht-vs-sporting-charleroi/2v8co5#5811827",
+      "checked_at": "2026-12-01T23:29:19.939Z"
+    },
+    {
+      "match_id": "5881761",
+      "city": "Osnabrück",
+      "stadium": "Stadion an der Bremer Brücke",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/st-pauli-vs-vfl-osnabruck/2noimj#5881761",
+      "checked_at": "2026-12-01T23:29:20.126Z"
     },
     {
       "match_id": "5868161",
@@ -1174,7 +1127,7 @@
       "stadium": "Riyadh Air Metropolitano",
       "country": "Spain",
       "source_url": "https://www.fotmob.com/matches/atletico-madrid-vs-valencia/3d5lpp#5868161",
-      "checked_at": "2026-12-01T10:36:18.712Z"
+      "checked_at": "2026-12-01T23:29:20.138Z"
     },
     {
       "match_id": "5846044",
@@ -1182,15 +1135,15 @@
       "stadium": "Red Bull Arena",
       "country": "Austria",
       "source_url": "https://www.fotmob.com/matches/wolfsberger-ac-vs-salzburg/16mwjm#5846044",
-      "checked_at": "2026-12-01T10:36:18.831Z"
+      "checked_at": "2026-12-01T23:29:20.271Z"
     },
     {
-      "match_id": "5781839",
-      "city": "Groningen",
-      "stadium": "Euroborg",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/fc-groningen-vs-feyenoord/2yg5rp#5781839",
-      "checked_at": "2026-12-01T10:36:18.877Z"
+      "match_id": "5803022",
+      "city": "Lorient",
+      "stadium": "Stade du Moustoir - Yves Allainmat",
+      "country": "France",
+      "source_url": "https://www.fotmob.com/matches/lille-vs-lorient/2he6a1#5803022",
+      "checked_at": "2026-12-01T23:29:20.471Z"
     },
     {
       "match_id": "5888134",
@@ -1200,20 +1153,28 @@
       "checked_at": "2026-11-26T23:29:58.086Z"
     },
     {
-      "match_id": "5803022",
-      "city": "Lorient",
-      "stadium": "Stade du Moustoir - Yves Allainmat",
-      "country": "France",
-      "source_url": "https://www.fotmob.com/matches/lille-vs-lorient/2he6a1#5803022",
-      "checked_at": "2026-12-01T10:36:19.116Z"
-    },
-    {
       "match_id": "5795556",
       "city": "Falmer, East Sussex",
       "stadium": "American Express Stadium",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/everton-vs-brighton-hove-albion/2y16fs#5795556",
-      "checked_at": "2026-12-01T10:36:19.135Z"
+      "checked_at": "2026-12-01T23:29:20.725Z"
+    },
+    {
+      "match_id": "5881256",
+      "city": "Mainz",
+      "stadium": "MEWA ARENA",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/freiburg-vs-mainz-05/2rau5h#5881256",
+      "checked_at": "2026-12-01T23:29:20.826Z"
+    },
+    {
+      "match_id": "5781839",
+      "city": "Groningen",
+      "stadium": "Euroborg",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/fc-groningen-vs-feyenoord/2yg5rp#5781839",
+      "checked_at": "2026-12-01T23:29:20.848Z"
     },
     {
       "match_id": "5973024",
@@ -1228,7 +1189,7 @@
       "stadium": "Štadión SNP Štiavničky",
       "country": "Slovakia",
       "source_url": "https://www.fotmob.com/matches/dukla-banska-bystrica-vs-fc-kosice/60rh5eyn#5772245",
-      "checked_at": "2026-12-01T10:36:19.496Z"
+      "checked_at": "2026-12-01T23:29:20.935Z"
     },
     {
       "match_id": "5811829",
@@ -1236,31 +1197,7 @@
       "stadium": "Jan Breydelstadion",
       "country": "Belgium",
       "source_url": "https://www.fotmob.com/matches/club-brugge-vs-westerlo/2s66si#5811829",
-      "checked_at": "2026-12-01T10:36:19.584Z"
-    },
-    {
-      "match_id": "5781831",
-      "city": "Alkmaar",
-      "stadium": "AFAS Stadion",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/nec-nijmegen-vs-az-alkmaar/2w140v#5781831",
-      "checked_at": "2026-12-01T10:36:19.771Z"
-    },
-    {
-      "match_id": "5803025",
-      "city": "Rennes",
-      "stadium": "Roazhon Park",
-      "country": "France",
-      "source_url": "https://www.fotmob.com/matches/monaco-vs-rennes/37b1ez#5803025",
-      "checked_at": "2026-12-01T10:36:19.873Z"
-    },
-    {
-      "match_id": "5795557",
-      "city": "Coventry, West Midlands",
-      "stadium": "Coventry Building Society Arena",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/coventry-city-vs-aston-villa/2yl0wq#5795557",
-      "checked_at": "2026-12-01T10:36:20.122Z"
+      "checked_at": "2026-12-01T23:29:21.350Z"
     },
     {
       "match_id": "5804318",
@@ -1268,39 +1205,31 @@
       "stadium": "Stade de Tourbillon",
       "country": "Switzerland",
       "source_url": "https://www.fotmob.com/matches/basel-vs-sion/3ceelw#5804318",
-      "checked_at": "2026-12-01T10:36:20.128Z"
+      "checked_at": "2026-12-01T23:29:21.421Z"
     },
     {
-      "match_id": "5881255",
-      "city": "Sinsheim",
-      "stadium": "SNP Arena",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/hoffenheim-vs-bayern-munchen/2ozk0w#5881255",
-      "checked_at": "2026-12-01T10:36:20.185Z"
+      "match_id": "5803025",
+      "city": "Rennes",
+      "stadium": "Roazhon Park",
+      "country": "France",
+      "source_url": "https://www.fotmob.com/matches/monaco-vs-rennes/37b1ez#5803025",
+      "checked_at": "2026-12-01T23:29:21.521Z"
     },
     {
-      "match_id": "5881256",
-      "city": "Mainz",
-      "stadium": "MEWA ARENA",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/freiburg-vs-mainz-05/2rau5h#5881256",
-      "checked_at": "2026-12-01T10:36:20.459Z"
+      "match_id": "5781831",
+      "city": "Alkmaar",
+      "stadium": "AFAS Stadion",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/nec-nijmegen-vs-az-alkmaar/2w140v#5781831",
+      "checked_at": "2026-12-01T23:29:21.544Z"
     },
     {
-      "match_id": "5811831",
-      "city": "Gent",
-      "stadium": "Planet Group Arena",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/gent-vs-sttruiden/3axza7#5811831",
-      "checked_at": "2026-12-01T10:36:20.562Z"
-    },
-    {
-      "match_id": "5868169",
-      "city": "Donostia-San Sebastián",
-      "stadium": "Estadio Municipal de Anoeta",
-      "country": "Spain",
-      "source_url": "https://www.fotmob.com/matches/getafe-vs-real-sociedad/2coi81#5868169",
-      "checked_at": "2026-12-01T10:36:20.615Z"
+      "match_id": "5795557",
+      "city": "Coventry, West Midlands",
+      "stadium": "Coventry Building Society Arena",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/coventry-city-vs-aston-villa/2yl0wq#5795557",
+      "checked_at": "2026-12-01T23:29:21.657Z"
     },
     {
       "match_id": "5811833",
@@ -1308,31 +1237,31 @@
       "stadium": "Achter De Kazerne",
       "country": "Belgium",
       "source_url": "https://www.fotmob.com/matches/union-stgilloise-vs-kv-mechelen/25y97m#5811833",
-      "checked_at": "2026-12-01T10:36:20.623Z"
+      "checked_at": "2026-12-01T23:29:21.976Z"
     },
     {
-      "match_id": "5795558",
-      "city": "London",
-      "stadium": "Selhurst Park",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/crystal-palace-vs-manchester-united/3c42bz#5795558",
-      "checked_at": "2026-12-01T10:36:20.940Z"
+      "match_id": "5811831",
+      "city": "Gent",
+      "stadium": "Planet Group Arena",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/gent-vs-sttruiden/3axza7#5811831",
+      "checked_at": "2026-12-01T23:29:22.120Z"
     },
     {
-      "match_id": "5803026",
-      "city": "Décines-Charpieu",
-      "stadium": "Groupama Stadium",
-      "country": "France",
-      "source_url": "https://www.fotmob.com/matches/marseille-vs-lyon/2s51f2#5803026",
-      "checked_at": "2026-12-01T10:36:21.000Z"
-    },
-    {
-      "match_id": "5868590",
-      "city": "Valladolid",
-      "stadium": "Estadio Municipal José Zorrilla",
+      "match_id": "5868169",
+      "city": "Donostia-San Sebastián",
+      "stadium": "Estadio Municipal de Anoeta",
       "country": "Spain",
-      "source_url": "https://www.fotmob.com/matches/tenerife-vs-real-valladolid/3cusrx#5868590",
-      "checked_at": "2026-12-01T10:36:21.056Z"
+      "source_url": "https://www.fotmob.com/matches/getafe-vs-real-sociedad/2coi81#5868169",
+      "checked_at": "2026-12-01T23:29:22.130Z"
+    },
+    {
+      "match_id": "5881255",
+      "city": "Sinsheim",
+      "stadium": "SNP Arena",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/hoffenheim-vs-bayern-munchen/2ozk0w#5881255",
+      "checked_at": "2026-12-01T23:29:22.167Z"
     },
     {
       "match_id": "5772244",
@@ -1340,15 +1269,15 @@
       "stadium": "Štadión Tehelné pole",
       "country": "Slovakia",
       "source_url": "https://www.fotmob.com/matches/slovan-bratislava-vs-dac-1904-dunajska-streda/2rd0dos#5772244",
-      "checked_at": "2026-12-01T10:36:21.061Z"
+      "checked_at": "2026-12-01T23:29:22.214Z"
     },
     {
-      "match_id": "5795560",
-      "city": "Hull",
-      "stadium": "MKM Stadium",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/tottenham-hotspur-vs-hull-city/2gmdmi#5795560",
-      "checked_at": "2026-12-01T10:36:21.168Z"
+      "match_id": "5803026",
+      "city": "Décines-Charpieu",
+      "stadium": "Groupama Stadium",
+      "country": "France",
+      "source_url": "https://www.fotmob.com/matches/marseille-vs-lyon/2s51f2#5803026",
+      "checked_at": "2026-12-01T23:29:22.463Z"
     },
     {
       "match_id": "6538764",
@@ -1356,31 +1285,31 @@
       "stadium": "Sportpark Panhuis (GVVV)",
       "country": "Netherlands",
       "source_url": "https://www.fotmob.com/matches/feyenoord-vs-gvvv-veenendaal/5yx3vfo#6538764",
-      "checked_at": "2026-12-01T10:36:21.299Z"
+      "checked_at": "2026-12-01T23:29:22.577Z"
     },
     {
-      "match_id": "6538766",
-      "city": "Hoek",
-      "stadium": "Sportpark Denoek",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/hoek-vs-az-alkmaar/1bxfc3#6538766",
-      "checked_at": "2026-12-01T10:36:21.382Z"
+      "match_id": "5795560",
+      "city": "Hull",
+      "stadium": "MKM Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/tottenham-hotspur-vs-hull-city/2gmdmi#5795560",
+      "checked_at": "2026-12-01T23:29:22.651Z"
     },
     {
-      "match_id": "1000015524",
-      "city": "Antwerp (Anvers)",
-      "stadium": "Olympisch Stadion",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/beerschot-vs-club-brugge-nxt/jp0a1enl#1000015524",
-      "checked_at": "2026-12-01T10:36:21.486Z"
+      "match_id": "5868590",
+      "city": "Valladolid",
+      "stadium": "Estadio Municipal José Zorrilla",
+      "country": "Spain",
+      "source_url": "https://www.fotmob.com/matches/tenerife-vs-real-valladolid/3cusrx#5868590",
+      "checked_at": "2026-12-01T23:29:22.687Z"
     },
     {
-      "match_id": "6538768",
-      "city": "Eindhoven",
-      "stadium": "Philips Stadion",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/vitesse-vs-psv-eindhoven/2d7c13#6538768",
-      "checked_at": "2026-12-01T10:36:21.584Z"
+      "match_id": "5795558",
+      "city": "London",
+      "stadium": "Selhurst Park",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/crystal-palace-vs-manchester-united/3c42bz#5795558",
+      "checked_at": "2026-12-01T23:29:22.861Z"
     },
     {
       "match_id": "6532339",
@@ -1388,31 +1317,15 @@
       "stadium": "Selhurst Park",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/sunderland-vs-crystal-palace/2rojsh#6532339",
-      "checked_at": "2026-12-01T10:36:21.590Z"
+      "checked_at": "2026-12-01T23:29:23.042Z"
     },
     {
-      "match_id": "6532340",
-      "city": "Liverpool",
-      "stadium": "Anfield",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340",
-      "checked_at": "2026-12-01T10:36:21.743Z"
-    },
-    {
-      "match_id": "6112504",
-      "city": "Craiova",
-      "stadium": "Complex Sportiv Craiova",
-      "country": "Romania",
-      "source_url": "https://www.fotmob.com/matches/fc-kobenhavn-vs-universitatea-craiova/1iupdmsm#6112504",
-      "checked_at": "2026-12-01T10:36:22.014Z"
-    },
-    {
-      "match_id": "6112409",
-      "city": "Beograd",
-      "stadium": "Stadion Rajko Mitić",
-      "country": "Serbia",
-      "source_url": "https://www.fotmob.com/matches/fk-crvena-zvezda-vs-trabzonspor/2t827o#6112409",
-      "checked_at": "2026-12-01T10:36:22.074Z"
+      "match_id": "1000015524",
+      "city": "Antwerp (Anvers)",
+      "stadium": "Olympisch Stadion",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/beerschot-vs-club-brugge-nxt/jp0a1enl#1000015524",
+      "checked_at": "2026-12-01T23:29:23.051Z"
     },
     {
       "match_id": "5803943",
@@ -1420,31 +1333,39 @@
       "stadium": "Chorten Arena",
       "country": "Poland",
       "source_url": "https://www.fotmob.com/matches/jagiellonia-biaystok-vs-pogon-szczecin/tno4d#5803943",
-      "checked_at": "2026-12-01T10:36:22.119Z"
+      "checked_at": "2026-12-01T23:29:23.088Z"
     },
     {
-      "match_id": "6112400",
-      "city": "Monaco",
-      "stadium": "Stade Louis-II",
-      "country": "",
-      "source_url": "https://www.fotmob.com/matches/monaco-vs-lincoln-red-imps-fc/1ypmpeoa#6112400",
-      "checked_at": "2026-12-01T10:36:22.218Z"
+      "match_id": "6538768",
+      "city": "Eindhoven",
+      "stadium": "Philips Stadion",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/vitesse-vs-psv-eindhoven/2d7c13#6538768",
+      "checked_at": "2026-12-01T23:29:23.144Z"
     },
     {
-      "match_id": "6112472",
-      "city": "Lugano",
-      "stadium": "AIL Arena",
-      "country": "Switzerland",
-      "source_url": "https://www.fotmob.com/matches/lugano-vs-sttruiden/2nbgx8#6112472",
-      "checked_at": "2026-12-01T10:36:22.269Z"
+      "match_id": "6538766",
+      "city": "Hoek",
+      "stadium": "Sportpark Denoek",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/hoek-vs-az-alkmaar/1bxfc3#6538766",
+      "checked_at": "2026-12-01T23:29:23.167Z"
     },
     {
-      "match_id": "6112414",
-      "city": "Athína (Athens)",
-      "stadium": "Olympiako Stadio Spyros Louis",
-      "country": "Greece",
-      "source_url": "https://www.fotmob.com/matches/panathinaikos-vs-brighton-hove-albion/3fy29q#6112414",
-      "checked_at": "2026-12-01T10:36:22.509Z"
+      "match_id": "6532340",
+      "city": "Liverpool",
+      "stadium": "Anfield",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/liverpool-vs-afc-bournemouth/2he69q#6532340",
+      "checked_at": "2026-12-01T23:29:23.365Z"
+    },
+    {
+      "match_id": "6112504",
+      "city": "Craiova",
+      "stadium": "Complex Sportiv Craiova",
+      "country": "Romania",
+      "source_url": "https://www.fotmob.com/matches/fc-kobenhavn-vs-universitatea-craiova/1iupdmsm#6112504",
+      "checked_at": "2026-12-01T23:29:23.469Z"
     },
     {
       "match_id": "6112544",
@@ -1452,7 +1373,15 @@
       "stadium": "S. Dariaus ir S. Girėno stadionas",
       "country": "Lithuania",
       "source_url": "https://www.fotmob.com/matches/freiburg-vs-fk-kauno-zalgiris/19zv69wp#6112544",
-      "checked_at": "2026-12-01T10:36:22.526Z"
+      "checked_at": "2026-12-01T23:29:23.507Z"
+    },
+    {
+      "match_id": "6112400",
+      "city": "Monaco",
+      "stadium": "Stade Louis-II",
+      "country": "",
+      "source_url": "https://www.fotmob.com/matches/monaco-vs-lincoln-red-imps-fc/1ypmpeoa#6112400",
+      "checked_at": "2026-12-01T23:29:23.605Z"
     },
     {
       "match_id": "1000015541",
@@ -1460,15 +1389,7 @@
       "stadium": "Patrostadion",
       "country": "Belgium",
       "source_url": "https://www.fotmob.com/matches/virton-vs-patro-eisden/id4mhml#1000015541",
-      "checked_at": "2026-12-01T10:36:22.544Z"
-    },
-    {
-      "match_id": "5832999",
-      "city": "Helmond",
-      "stadium": "MySteel Stadion",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/helmond-sport-vs-jong-az-alkmaar/30lz4m98#5832999",
-      "checked_at": "2026-12-01T10:36:22.659Z"
+      "checked_at": "2026-12-01T23:29:23.910Z"
     },
     {
       "match_id": "5881763",
@@ -1476,15 +1397,39 @@
       "stadium": "LEAG Energie Stadion",
       "country": "Germany",
       "source_url": "https://www.fotmob.com/matches/holstein-kiel-vs-energie-cottbus/29izl4#5881763",
-      "checked_at": "2026-12-01T10:36:22.725Z"
+      "checked_at": "2026-12-01T23:29:23.938Z"
     },
     {
-      "match_id": "5881262",
-      "city": "München",
-      "stadium": "Allianz Arena",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/werder-bremen-vs-bayern-munchen/2u459n#5881262",
-      "checked_at": "2026-12-01T10:36:22.836Z"
+      "match_id": "6112414",
+      "city": "Athína (Athens)",
+      "stadium": "Olympiako Stadio Spyros Louis",
+      "country": "Greece",
+      "source_url": "https://www.fotmob.com/matches/panathinaikos-vs-brighton-hove-albion/3fy29q#6112414",
+      "checked_at": "2026-12-01T23:29:23.991Z"
+    },
+    {
+      "match_id": "6112409",
+      "city": "Beograd",
+      "stadium": "Stadion Rajko Mitić",
+      "country": "Serbia",
+      "source_url": "https://www.fotmob.com/matches/fk-crvena-zvezda-vs-trabzonspor/2t827o#6112409",
+      "checked_at": "2026-12-01T23:29:24.007Z"
+    },
+    {
+      "match_id": "6112472",
+      "city": "Lugano",
+      "stadium": "AIL Arena",
+      "country": "Switzerland",
+      "source_url": "https://www.fotmob.com/matches/lugano-vs-sttruiden/2nbgx8#6112472",
+      "checked_at": "2026-12-01T23:29:24.055Z"
+    },
+    {
+      "match_id": "5832999",
+      "city": "Helmond",
+      "stadium": "MySteel Stadion",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/helmond-sport-vs-jong-az-alkmaar/30lz4m98#5832999",
+      "checked_at": "2026-12-01T23:29:24.076Z"
     },
     {
       "match_id": "5881769",
@@ -1492,7 +1437,7 @@
       "stadium": "Millerntor-Stadion",
       "country": "Germany",
       "source_url": "https://www.fotmob.com/matches/st-pauli-vs-hertha-bsc/27dtj2#5881769",
-      "checked_at": "2026-12-01T10:36:22.924Z"
+      "checked_at": "2026-12-01T23:29:24.368Z"
     },
     {
       "match_id": "5881767",
@@ -1500,23 +1445,7 @@
       "stadium": "BBBank Wildpark",
       "country": "Germany",
       "source_url": "https://www.fotmob.com/matches/karlsruher-sc-vs-dynamo-dresden/2bs22k#5881767",
-      "checked_at": "2026-12-01T10:36:23.004Z"
-    },
-    {
-      "match_id": "5837007",
-      "city": "Bristol",
-      "stadium": "Ashton Gate Stadium",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/cardiff-city-vs-bristol-city/2bqm9d#5837007",
-      "checked_at": "2026-12-01T10:36:23.097Z"
-    },
-    {
-      "match_id": "5837015",
-      "city": "Watford",
-      "stadium": "Vicarage Road",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/bolton-wanderers-vs-watford/2sj7fh#5837015",
-      "checked_at": "2026-12-01T10:36:23.146Z"
+      "checked_at": "2026-12-01T23:29:24.551Z"
     },
     {
       "match_id": "5881770",
@@ -1524,7 +1453,15 @@
       "stadium": "Volkswagen Arena",
       "country": "Germany",
       "source_url": "https://www.fotmob.com/matches/wolfsburg-vs-arminia-bielefeld/2vd539#5881770",
-      "checked_at": "2026-12-01T10:36:23.288Z"
+      "checked_at": "2026-12-01T23:29:24.629Z"
+    },
+    {
+      "match_id": "5837015",
+      "city": "Watford",
+      "stadium": "Vicarage Road",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/bolton-wanderers-vs-watford/2sj7fh#5837015",
+      "checked_at": "2026-12-01T23:29:24.813Z"
     },
     {
       "match_id": "5837006",
@@ -1532,15 +1469,15 @@
       "stadium": "St. Andrew's @ Knighthead Park",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/west-ham-united-vs-birmingham-city/2h88f6#5837006",
-      "checked_at": "2026-12-01T10:36:23.317Z"
+      "checked_at": "2026-12-01T23:29:24.944Z"
     },
     {
-      "match_id": "5881261",
-      "city": "Leverkusen",
-      "stadium": "BayArena",
+      "match_id": "5881262",
+      "city": "München",
+      "stadium": "Allianz Arena",
       "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/bayer-leverkusen-vs-eintracht-frankfurt/2obzwc#5881261",
-      "checked_at": "2026-12-01T10:36:23.485Z"
+      "source_url": "https://www.fotmob.com/matches/werder-bremen-vs-bayern-munchen/2u459n#5881262",
+      "checked_at": "2026-12-01T23:29:25.055Z"
     },
     {
       "match_id": "5881265",
@@ -1548,7 +1485,15 @@
       "stadium": "MEWA ARENA",
       "country": "Germany",
       "source_url": "https://www.fotmob.com/matches/1-fc-koln-vs-mainz-05/2vaqtz#5881265",
-      "checked_at": "2026-12-01T10:36:23.524Z"
+      "checked_at": "2026-12-01T23:29:25.115Z"
+    },
+    {
+      "match_id": "5837007",
+      "city": "Bristol",
+      "stadium": "Ashton Gate Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/cardiff-city-vs-bristol-city/2bqm9d#5837007",
+      "checked_at": "2026-12-01T23:29:25.220Z"
     },
     {
       "match_id": "5837008",
@@ -1556,7 +1501,7 @@
       "stadium": "Turf Moor",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/burnley-vs-stoke-city/2smptk#5837008",
-      "checked_at": "2026-12-01T10:36:23.587Z"
+      "checked_at": "2026-12-01T23:29:25.274Z"
     },
     {
       "match_id": "5837013",
@@ -1564,47 +1509,7 @@
       "stadium": "St. Mary's Stadium",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/southampton-vs-blackburn-rovers/2f9r1c#5837013",
-      "checked_at": "2026-12-01T10:36:23.680Z"
-    },
-    {
-      "match_id": "5795572",
-      "city": "Manchester",
-      "stadium": "Etihad Stadium",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/manchester-city-vs-hull-city/2fahgx#5795572",
-      "checked_at": "2026-12-01T10:36:23.745Z"
-    },
-    {
-      "match_id": "5837017",
-      "city": "Wrexham (Wrecsam)",
-      "stadium": "Racecourse Ground",
-      "country": "Wales",
-      "source_url": "https://www.fotmob.com/matches/wrexham-vs-queens-park-rangers/3b8ozg#5837017",
-      "checked_at": "2026-12-01T10:36:23.950Z"
-    },
-    {
-      "match_id": "5868180",
-      "city": "Valencia",
-      "stadium": "Estadio de Mestalla",
-      "country": "Spain",
-      "source_url": "https://www.fotmob.com/matches/espanyol-vs-valencia/2xi6sb#5868180",
-      "checked_at": "2026-12-01T10:36:24.020Z"
-    },
-    {
-      "match_id": "5765981",
-      "city": "Rijeka",
-      "stadium": "Stadion HNK Rijeka",
-      "country": "Croatia",
-      "source_url": "https://www.fotmob.com/matches/slaven-vs-rijeka/151z5p#5765981",
-      "checked_at": "2026-12-01T10:36:24.338Z"
-    },
-    {
-      "match_id": "5853591",
-      "city": null,
-      "stadium": "Arena Francisc Neuman",
-      "country": "",
-      "source_url": "https://www.fotmob.com/matches/universitatea-cluj-vs-uta-arad/2w8xz9wl#5853591",
-      "checked_at": "2026-12-01T10:36:24.343Z"
+      "checked_at": "2026-12-01T23:29:25.494Z"
     },
     {
       "match_id": "5795570",
@@ -1612,15 +1517,23 @@
       "stadium": "Elland Road",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/leeds-united-vs-fulham/2s5tto#5795570",
-      "checked_at": "2026-12-01T10:36:24.409Z"
+      "checked_at": "2026-12-01T23:29:25.531Z"
     },
     {
-      "match_id": "5795571",
-      "city": "Liverpool",
-      "stadium": "Anfield",
+      "match_id": "5881261",
+      "city": "Leverkusen",
+      "stadium": "BayArena",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/bayer-leverkusen-vs-eintracht-frankfurt/2obzwc#5881261",
+      "checked_at": "2026-12-01T23:29:25.552Z"
+    },
+    {
+      "match_id": "5795572",
+      "city": "Manchester",
+      "stadium": "Etihad Stadium",
       "country": "England",
-      "source_url": "https://www.fotmob.com/matches/tottenham-hotspur-vs-liverpool/2gg3ek#5795571",
-      "checked_at": "2026-12-01T10:36:24.517Z"
+      "source_url": "https://www.fotmob.com/matches/manchester-city-vs-hull-city/2fahgx#5795572",
+      "checked_at": "2026-12-01T23:29:25.660Z"
     },
     {
       "match_id": "5795565",
@@ -1628,39 +1541,15 @@
       "stadium": "Vitality Stadium",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/coventry-city-vs-afc-bournemouth/2hl8gc#5795565",
-      "checked_at": "2026-12-01T10:36:24.565Z"
+      "checked_at": "2026-12-01T23:29:25.735Z"
     },
     {
-      "match_id": "5781840",
-      "city": "Sittard",
-      "stadium": "Fortuna Sittard Stadion",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/fortuna-sittard-vs-sparta-rotterdam/1vb764#5781840",
-      "checked_at": "2026-12-01T10:36:24.723Z"
-    },
-    {
-      "match_id": "5881762",
-      "city": "Bochum",
-      "stadium": "Ruhrstadion",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/magdeburg-vs-bochum/2pixet#5881762",
-      "checked_at": "2026-12-01T10:36:24.787Z"
-    },
-    {
-      "match_id": "5804322",
-      "city": "Basel",
-      "stadium": "St. Jakob-Park",
-      "country": "Switzerland",
-      "source_url": "https://www.fotmob.com/matches/basel-vs-fc-zurich/3d61as#5804322",
-      "checked_at": "2026-12-01T10:36:24.886Z"
-    },
-    {
-      "match_id": "5811839",
-      "city": "Charleroi",
-      "stadium": "Stade du Pays de Charleroi",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/sporting-charleroi-vs-genk/3ark0i#5811839",
-      "checked_at": "2026-12-01T10:36:24.983Z"
+      "match_id": "5837017",
+      "city": "Wrexham (Wrecsam)",
+      "stadium": "Racecourse Ground",
+      "country": "Wales",
+      "source_url": "https://www.fotmob.com/matches/wrexham-vs-queens-park-rangers/3b8ozg#5837017",
+      "checked_at": "2026-12-01T23:29:25.842Z"
     },
     {
       "match_id": "5781848",
@@ -1668,63 +1557,63 @@
       "stadium": "Stadion Woudestein",
       "country": "Netherlands",
       "source_url": "https://www.fotmob.com/matches/excelsior-vs-az-alkmaar/3ggw05#5781848",
-      "checked_at": "2026-12-01T10:36:25.046Z"
+      "checked_at": "2026-12-01T23:29:25.949Z"
     },
     {
-      "match_id": "5887710",
-      "city": "Arouca",
-      "stadium": "Estádio Municipal de Arouca",
-      "country": "Portugal",
-      "source_url": "https://www.fotmob.com/matches/arouca-vs-casa-pia-ac/vllfbf8#5887710",
-      "checked_at": "2026-12-01T10:36:25.116Z"
+      "match_id": "5765981",
+      "city": "Rijeka",
+      "stadium": "Stadion HNK Rijeka",
+      "country": "Croatia",
+      "source_url": "https://www.fotmob.com/matches/slaven-vs-rijeka/151z5p#5765981",
+      "checked_at": "2026-12-01T23:29:26.024Z"
     },
     {
-      "match_id": "5868592",
-      "city": "Almería",
-      "stadium": "UD Almería Stadium",
+      "match_id": "5853591",
+      "city": null,
+      "stadium": "Arena Francisc Neuman",
+      "country": "",
+      "source_url": "https://www.fotmob.com/matches/universitatea-cluj-vs-uta-arad/2w8xz9wl#5853591",
+      "checked_at": "2026-12-01T23:29:26.045Z"
+    },
+    {
+      "match_id": "5868180",
+      "city": "Valencia",
+      "stadium": "Estadio de Mestalla",
       "country": "Spain",
-      "source_url": "https://www.fotmob.com/matches/almeria-vs-real-valladolid/3ctxok#5868592",
-      "checked_at": "2026-12-01T10:36:25.319Z"
+      "source_url": "https://www.fotmob.com/matches/espanyol-vs-valencia/2xi6sb#5868180",
+      "checked_at": "2026-12-01T23:29:26.118Z"
     },
     {
-      "match_id": "5868598",
-      "city": "Donostia-San Sebastián",
-      "stadium": "Estadio Izan",
-      "country": "Spain",
-      "source_url": "https://www.fotmob.com/matches/cordoba-vs-real-sociedad-b/6lw34rc#5868598",
-      "checked_at": "2026-12-01T10:36:25.415Z"
+      "match_id": "5795571",
+      "city": "Liverpool",
+      "stadium": "Anfield",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/tottenham-hotspur-vs-liverpool/2gg3ek#5795571",
+      "checked_at": "2026-12-01T23:29:26.269Z"
     },
     {
-      "match_id": "5868599",
-      "city": "Sabadell",
-      "stadium": "Estadi Municipal de la Nova Creu Alta",
-      "country": "Spain",
-      "source_url": "https://www.fotmob.com/matches/sabadell-vs-las-palmas/19bxy8#5868599",
-      "checked_at": "2026-12-01T10:36:25.501Z"
-    },
-    {
-      "match_id": "5881764",
-      "city": "Darmstadt",
-      "stadium": "Merck-Stadion am Böllenfalltor",
+      "match_id": "5881762",
+      "city": "Bochum",
+      "stadium": "Ruhrstadion",
       "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/darmstadt-vs-greuther-furth/2a883b#5881764",
-      "checked_at": "2026-12-01T10:36:25.538Z"
+      "source_url": "https://www.fotmob.com/matches/magdeburg-vs-bochum/2pixet#5881762",
+      "checked_at": "2026-12-01T23:29:26.375Z"
     },
     {
-      "match_id": "5781843",
-      "city": "Rotterdam",
-      "stadium": "Stadion Feijenoord",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/fc-twente-vs-feyenoord/2xqo1g#5781843",
-      "checked_at": "2026-12-01T10:36:25.748Z"
+      "match_id": "5811839",
+      "city": "Charleroi",
+      "stadium": "Stade du Pays de Charleroi",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/sporting-charleroi-vs-genk/3ark0i#5811839",
+      "checked_at": "2026-12-01T23:29:26.465Z"
     },
     {
-      "match_id": "5881765",
-      "city": "Hannover",
-      "stadium": "Heinz von Heiden-Arena",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/kaiserslautern-vs-hannover-96/2r7bcp#5881765",
-      "checked_at": "2026-12-01T10:36:25.804Z"
+      "match_id": "5804322",
+      "city": "Basel",
+      "stadium": "St. Jakob-Park",
+      "country": "Switzerland",
+      "source_url": "https://www.fotmob.com/matches/basel-vs-fc-zurich/3d61as#5804322",
+      "checked_at": "2026-12-01T23:29:26.568Z"
     },
     {
       "match_id": "5868175",
@@ -1732,7 +1621,63 @@
       "stadium": "Spotify Camp Nou",
       "country": "Spain",
       "source_url": "https://www.fotmob.com/matches/real-sociedad-vs-barcelona/2g0lhd#5868175",
-      "checked_at": "2026-12-01T10:36:25.923Z"
+      "checked_at": "2026-12-01T23:29:26.604Z"
+    },
+    {
+      "match_id": "5887710",
+      "city": "Arouca",
+      "stadium": "Estádio Municipal de Arouca",
+      "country": "Portugal",
+      "source_url": "https://www.fotmob.com/matches/arouca-vs-casa-pia-ac/vllfbf8#5887710",
+      "checked_at": "2026-12-01T23:29:26.725Z"
+    },
+    {
+      "match_id": "5781840",
+      "city": "Sittard",
+      "stadium": "Fortuna Sittard Stadion",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/fortuna-sittard-vs-sparta-rotterdam/1vb764#5781840",
+      "checked_at": "2026-12-01T23:29:26.838Z"
+    },
+    {
+      "match_id": "5868592",
+      "city": "Almería",
+      "stadium": "UD Almería Stadium",
+      "country": "Spain",
+      "source_url": "https://www.fotmob.com/matches/almeria-vs-real-valladolid/3ctxok#5868592",
+      "checked_at": "2026-12-01T23:29:26.933Z"
+    },
+    {
+      "match_id": "5868599",
+      "city": "Sabadell",
+      "stadium": "Estadi Municipal de la Nova Creu Alta",
+      "country": "Spain",
+      "source_url": "https://www.fotmob.com/matches/sabadell-vs-las-palmas/19bxy8#5868599",
+      "checked_at": "2026-12-01T23:29:26.950Z"
+    },
+    {
+      "match_id": "5868598",
+      "city": "Donostia-San Sebastián",
+      "stadium": "Estadio Izan",
+      "country": "Spain",
+      "source_url": "https://www.fotmob.com/matches/cordoba-vs-real-sociedad-b/6lw34rc#5868598",
+      "checked_at": "2026-12-01T23:29:27.031Z"
+    },
+    {
+      "match_id": "5881764",
+      "city": "Darmstadt",
+      "stadium": "Merck-Stadion am Böllenfalltor",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/darmstadt-vs-greuther-furth/2a883b#5881764",
+      "checked_at": "2026-12-01T23:29:27.049Z"
+    },
+    {
+      "match_id": "5781843",
+      "city": "Rotterdam",
+      "stadium": "Stadion Feijenoord",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/fc-twente-vs-feyenoord/2xqo1g#5781843",
+      "checked_at": "2026-12-01T23:29:27.277Z"
     },
     {
       "match_id": "5749798",
@@ -1740,39 +1685,7 @@
       "stadium": "Stadio Olimpico Grande Torino",
       "country": "Italy",
       "source_url": "https://www.fotmob.com/matches/cagliari-vs-torino/2s2af3#5749798",
-      "checked_at": "2026-12-01T10:36:26.168Z"
-    },
-    {
-      "match_id": "5811843",
-      "city": "Sint-Truiden (St.-Trond)",
-      "stadium": "Daio Wasabi Stayen Stadium",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/kortrijk-vs-sttruiden/2un88h#5811843",
-      "checked_at": "2026-12-01T10:36:26.278Z"
-    },
-    {
-      "match_id": "5881264",
-      "city": "Freiburg im Breisgau",
-      "stadium": "Europa-Park Stadion",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/freiburg-vs-vfb-stuttgart/2vapn0#5881264",
-      "checked_at": "2026-12-01T10:36:26.389Z"
-    },
-    {
-      "match_id": "5811841",
-      "city": "Bruxelles (Brussels)",
-      "stadium": "Stade Joseph Mariën",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/union-stgilloise-vs-club-brugge/27aoae#5811841",
-      "checked_at": "2026-12-01T10:36:26.681Z"
-    },
-    {
-      "match_id": "5881268",
-      "city": "Berlin",
-      "stadium": "Stadion An der Alten Försterei",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/union-berlin-vs-hoffenheim/27txza#5881268",
-      "checked_at": "2026-12-01T10:36:26.793Z"
+      "checked_at": "2026-12-01T23:29:27.405Z"
     },
     {
       "match_id": "5795568",
@@ -1780,7 +1693,38 @@
       "stadium": "American Express Stadium",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/ipswich-town-vs-brighton-hove-albion/3ccoit#5795568",
-      "checked_at": "2026-12-01T10:36:27.139Z"
+      "checked_at": "2026-12-01T23:29:27.456Z"
+    },
+    {
+      "match_id": "5881264",
+      "city": "Freiburg im Breisgau",
+      "stadium": "Europa-Park Stadion",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/freiburg-vs-vfb-stuttgart/2vapn0#5881264",
+      "checked_at": "2026-12-01T23:29:27.595Z"
+    },
+    {
+      "match_id": "5811843",
+      "city": "Sint-Truiden (St.-Trond)",
+      "stadium": "Daio Wasabi Stayen Stadium",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/kortrijk-vs-sttruiden/2un88h#5811843",
+      "checked_at": "2026-12-01T23:29:27.703Z"
+    },
+    {
+      "match_id": "5881765",
+      "city": "Hannover",
+      "stadium": "Heinz von Heiden-Arena",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/kaiserslautern-vs-hannover-96/2r7bcp#5881765",
+      "checked_at": "2026-12-01T23:29:27.765Z"
+    },
+    {
+      "match_id": "6839103",
+      "city": null,
+      "stadium": null,
+      "source_url": "https://www.fotmob.com/matches/lille-vs-valenciennes/2u0z09#6839103",
+      "checked_at": "2026-12-01T23:29:27.914Z"
     },
     {
       "match_id": "5794010",
@@ -1788,7 +1732,22 @@
       "stadium": "Ibrox Stadium",
       "country": "Scotland",
       "source_url": "https://www.fotmob.com/matches/rangers-vs-heart-midlothian/2svtlk#5794010",
-      "checked_at": "2026-12-01T10:36:27.206Z"
+      "checked_at": "2026-12-01T23:29:27.968Z"
+    },
+    {
+      "match_id": "5881268",
+      "city": "Berlin",
+      "stadium": "Stadion An der Alten Försterei",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/union-berlin-vs-hoffenheim/27txza#5881268",
+      "checked_at": "2026-12-01T23:29:27.980Z"
+    },
+    {
+      "match_id": "6839100",
+      "city": null,
+      "stadium": null,
+      "source_url": "https://www.fotmob.com/matches/nancy-vs-lyon/2qxjcb#6839100",
+      "checked_at": "2026-12-01T23:29:28.105Z"
     },
     {
       "match_id": "5888148",
@@ -1798,12 +1757,26 @@
       "checked_at": "2026-11-26T23:30:05.956Z"
     },
     {
-      "match_id": "5781845",
-      "city": "Eindhoven",
-      "stadium": "Philips Stadion",
-      "country": "Netherlands",
-      "source_url": "https://www.fotmob.com/matches/pec-zwolle-vs-psv-eindhoven/1vgojf#5781845",
-      "checked_at": "2026-12-01T10:36:27.657Z"
+      "match_id": "6839076",
+      "city": null,
+      "stadium": null,
+      "source_url": "https://www.fotmob.com/matches/monaco-vs-riviera/10rmcw5pk#6839076",
+      "checked_at": "2026-12-01T23:29:28.279Z"
+    },
+    {
+      "match_id": "6839101",
+      "city": null,
+      "stadium": null,
+      "source_url": "https://www.fotmob.com/matches/le-havre-vs-racing-club-de-france/12zvk1r0#6839101",
+      "checked_at": "2026-12-01T23:29:28.405Z"
+    },
+    {
+      "match_id": "5811844",
+      "city": "Westerlo",
+      "stadium": "Het Kuipje",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/gent-vs-westerlo/3azoz7#5811844",
+      "checked_at": "2026-12-01T23:29:28.422Z"
     },
     {
       "match_id": "5795569",
@@ -1811,7 +1784,39 @@
       "stadium": "Stamford Bridge",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/chelsea-vs-aston-villa/2w6q11#5795569",
-      "checked_at": "2026-12-01T10:36:27.696Z"
+      "checked_at": "2026-12-01T23:29:28.476Z"
+    },
+    {
+      "match_id": "1000015537",
+      "city": "Lier",
+      "stadium": "AsterX Group-f Arena",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/k-lierse-sk-vs-genk-u23/lp4k5pr4#1000015537",
+      "checked_at": "2026-12-01T23:29:28.533Z"
+    },
+    {
+      "match_id": "5781845",
+      "city": "Eindhoven",
+      "stadium": "Philips Stadion",
+      "country": "Netherlands",
+      "source_url": "https://www.fotmob.com/matches/pec-zwolle-vs-psv-eindhoven/1vgojf#5781845",
+      "checked_at": "2026-12-01T23:29:28.745Z"
+    },
+    {
+      "match_id": "5881267",
+      "city": "Gelsenkirchen",
+      "stadium": "VELTINS-Arena",
+      "country": "Germany",
+      "source_url": "https://www.fotmob.com/matches/borussia-monchengladbach-vs-schalke-04/3at9ih#5881267",
+      "checked_at": "2026-12-01T23:29:29.084Z"
+    },
+    {
+      "match_id": "5795575",
+      "city": "Birmingham",
+      "stadium": "Villa Park",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/leeds-united-vs-aston-villa/2w9xjd#5795575",
+      "checked_at": "2026-12-01T23:29:29.318Z"
     },
     {
       "match_id": "5987585",
@@ -1821,60 +1826,20 @@
       "checked_at": "2026-11-26T23:30:06.774Z"
     },
     {
-      "match_id": "1000015537",
-      "city": "Lier",
-      "stadium": "AsterX Group-f Arena",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/k-lierse-sk-vs-genk-u23/lp4k5pr4#1000015537",
-      "checked_at": "2026-12-01T10:36:27.775Z"
-    },
-    {
-      "match_id": "5811844",
-      "city": "Westerlo",
-      "stadium": "Het Kuipje",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/gent-vs-westerlo/3azoz7#5811844",
-      "checked_at": "2026-12-01T10:36:27.802Z"
-    },
-    {
-      "match_id": "5881267",
-      "city": "Gelsenkirchen",
-      "stadium": "VELTINS-Arena",
-      "country": "Germany",
-      "source_url": "https://www.fotmob.com/matches/borussia-monchengladbach-vs-schalke-04/3at9ih#5881267",
-      "checked_at": "2026-12-01T10:36:27.965Z"
-    },
-    {
-      "match_id": "5795575",
-      "city": "Birmingham",
-      "stadium": "Villa Park",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/leeds-united-vs-aston-villa/2w9xjd#5795575",
-      "checked_at": "2026-12-01T10:36:28.138Z"
-    },
-    {
-      "match_id": "5837025",
-      "city": "London",
-      "stadium": "MATRADE Loftus Road",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/bristol-city-vs-queens-park-rangers/2uzjjr#5837025",
-      "checked_at": "2026-12-01T10:36:28.184Z"
-    },
-    {
       "match_id": "5811846",
       "city": "Brugge",
       "stadium": "Jan Breydelstadion",
       "country": "Belgium",
       "source_url": "https://www.fotmob.com/matches/club-brugge-vs-sporting-charleroi/2s0bu6#5811846",
-      "checked_at": "2026-12-01T10:36:28.189Z"
+      "checked_at": "2026-12-01T23:29:29.405Z"
     },
     {
-      "match_id": "5837021",
-      "city": "London",
-      "stadium": "The Valley",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/charlton-athletic-vs-southampton/2d7bw9#5837021",
-      "checked_at": "2026-12-01T10:36:28.251Z"
+      "match_id": "5811841",
+      "city": "Bruxelles (Brussels)",
+      "stadium": "Stade Joseph Mariën",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/union-stgilloise-vs-club-brugge/27aoae#5811841",
+      "checked_at": "2026-12-01T23:29:29.419Z"
     },
     {
       "match_id": "5837019",
@@ -1882,39 +1847,23 @@
       "stadium": "Toughsheet Community Stadium",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/burnley-vs-bolton-wanderers/2bj2rs#5837019",
-      "checked_at": "2026-12-01T10:36:28.260Z"
+      "checked_at": "2026-12-01T23:29:29.557Z"
     },
     {
-      "match_id": "5811849",
-      "city": "Kortrijk",
-      "stadium": "Guldensporenstadion",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/kortrijk-vs-cercle-brugge/2ui216#5811849",
-      "checked_at": "2026-12-01T10:36:28.534Z"
-    },
-    {
-      "match_id": "5795579",
+      "match_id": "5837025",
       "city": "London",
-      "stadium": "Craven Cottage",
+      "stadium": "MATRADE Loftus Road",
       "country": "England",
-      "source_url": "https://www.fotmob.com/matches/fulham-vs-brighton-hove-albion/3c2rvp#5795579",
-      "checked_at": "2026-12-01T10:36:28.649Z"
+      "source_url": "https://www.fotmob.com/matches/bristol-city-vs-queens-park-rangers/2uzjjr#5837025",
+      "checked_at": "2026-12-01T23:29:29.720Z"
     },
     {
-      "match_id": "5837018",
-      "city": "Blackburn, Lancashire",
-      "stadium": "Ewood Park",
+      "match_id": "5837021",
+      "city": "London",
+      "stadium": "The Valley",
       "country": "England",
-      "source_url": "https://www.fotmob.com/matches/blackburn-rovers-vs-birmingham-city/2h8ls3#5837018",
-      "checked_at": "2026-12-01T10:36:28.680Z"
-    },
-    {
-      "match_id": "5811851",
-      "city": "Heverlee",
-      "stadium": "King Power at Den Dreef Stadion",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/oh-leuven-vs-westerlo/159sku#5811851",
-      "checked_at": "2026-12-01T10:36:28.685Z"
+      "source_url": "https://www.fotmob.com/matches/charlton-athletic-vs-southampton/2d7bw9#5837021",
+      "checked_at": "2026-12-01T23:29:29.758Z"
     },
     {
       "match_id": "5795581",
@@ -1922,23 +1871,39 @@
       "stadium": "Portman Road",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/ipswich-town-vs-brentford/396dqp#5795581",
-      "checked_at": "2026-12-01T10:36:28.840Z"
+      "checked_at": "2026-12-01T23:29:29.879Z"
     },
     {
-      "match_id": "5795580",
-      "city": "Hull",
-      "stadium": "MKM Stadium",
+      "match_id": "5837018",
+      "city": "Blackburn, Lancashire",
+      "stadium": "Ewood Park",
       "country": "England",
-      "source_url": "https://www.fotmob.com/matches/liverpool-vs-hull-city/2ha38a#5795580",
-      "checked_at": "2026-12-01T10:36:29.091Z"
+      "source_url": "https://www.fotmob.com/matches/blackburn-rovers-vs-birmingham-city/2h8ls3#5837018",
+      "checked_at": "2026-12-01T23:29:29.949Z"
     },
     {
-      "match_id": "5811845",
-      "city": "Bruxelles (Brussel)",
-      "stadium": "Lotto Park",
+      "match_id": "5795579",
+      "city": "London",
+      "stadium": "Craven Cottage",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/fulham-vs-brighton-hove-albion/3c2rvp#5795579",
+      "checked_at": "2026-12-01T23:29:30.112Z"
+    },
+    {
+      "match_id": "5811851",
+      "city": "Heverlee",
+      "stadium": "King Power at Den Dreef Stadion",
       "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/anderlecht-vs-sttruiden/2vcqs1#5811845",
-      "checked_at": "2026-12-01T10:36:29.128Z"
+      "source_url": "https://www.fotmob.com/matches/oh-leuven-vs-westerlo/159sku#5811851",
+      "checked_at": "2026-12-01T23:29:30.269Z"
+    },
+    {
+      "match_id": "5811849",
+      "city": "Kortrijk",
+      "stadium": "Guldensporenstadion",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/kortrijk-vs-cercle-brugge/2ui216#5811849",
+      "checked_at": "2026-12-01T23:29:30.291Z"
     },
     {
       "match_id": "5794016",
@@ -1946,7 +1911,31 @@
       "stadium": "The BBSP Stadium Rugby Park",
       "country": "Scotland",
       "source_url": "https://www.fotmob.com/matches/rangers-vs-kilmarnock/2fika2#5794016",
-      "checked_at": "2026-12-01T10:36:29.149Z"
+      "checked_at": "2026-12-01T23:29:30.353Z"
+    },
+    {
+      "match_id": "5795580",
+      "city": "Hull",
+      "stadium": "MKM Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/liverpool-vs-hull-city/2ha38a#5795580",
+      "checked_at": "2026-12-01T23:29:30.408Z"
+    },
+    {
+      "match_id": "5811853",
+      "city": "Liège (Luik)",
+      "stadium": "Stade Maurice Dufrasne",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/union-stgilloise-vs-standard-liege/2o2d9v#5811853",
+      "checked_at": "2026-12-01T23:29:30.427Z"
+    },
+    {
+      "match_id": "5811845",
+      "city": "Bruxelles (Brussel)",
+      "stadium": "Lotto Park",
+      "country": "Belgium",
+      "source_url": "https://www.fotmob.com/matches/anderlecht-vs-sttruiden/2vcqs1#5811845",
+      "checked_at": "2026-12-01T23:29:30.545Z"
     },
     {
       "match_id": "5795576",
@@ -1954,15 +1943,31 @@
       "stadium": "Coventry Building Society Arena",
       "country": "England",
       "source_url": "https://www.fotmob.com/matches/chelsea-vs-coventry-city/2fauon#5795576",
-      "checked_at": "2026-12-01T10:36:29.209Z"
+      "checked_at": "2026-12-01T23:29:30.822Z"
     },
     {
-      "match_id": "5811847",
-      "city": "Genk",
-      "stadium": "Cegeka Arena",
-      "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/lommel-vs-genk/2ax8wc#5811847",
-      "checked_at": "2026-12-01T10:36:29.282Z"
+      "match_id": "5795577",
+      "city": "London",
+      "stadium": "Selhurst Park",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/arsenal-vs-crystal-palace/36ytc8#5795577",
+      "checked_at": "2026-12-01T23:29:30.890Z"
+    },
+    {
+      "match_id": "5887719",
+      "city": "Barcelos",
+      "stadium": "Estádio Cidade de Barcelos",
+      "country": "Portugal",
+      "source_url": "https://www.fotmob.com/matches/gil-vicente-vs-arouca/6gyvnwh#5887719",
+      "checked_at": "2026-12-01T23:29:31.001Z"
+    },
+    {
+      "match_id": "5795594",
+      "city": "London",
+      "stadium": "Tottenham Hotspur Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/tottenham-hotspur-vs-brighton-hove-albion/2x42vj#5795594",
+      "checked_at": "2026-12-01T23:29:31.040Z"
     },
     {
       "match_id": "5888155",
@@ -1972,36 +1977,84 @@
       "checked_at": "2026-11-29T23:29:58.310Z"
     },
     {
-      "match_id": "5795577",
-      "city": "London",
-      "stadium": "Selhurst Park",
-      "country": "England",
-      "source_url": "https://www.fotmob.com/matches/arsenal-vs-crystal-palace/36ytc8#5795577",
-      "checked_at": "2026-12-01T10:36:29.639Z"
-    },
-    {
       "match_id": "5811848",
       "city": "Gent",
       "stadium": "Planet Group Arena",
       "country": "Belgium",
       "source_url": "https://www.fotmob.com/matches/royal-antwerp-vs-gent/3au4i1#5811848",
-      "checked_at": "2026-12-01T10:36:29.655Z"
+      "checked_at": "2026-12-01T23:29:31.425Z"
     },
     {
-      "match_id": "5811853",
-      "city": "Liège (Luik)",
-      "stadium": "Stade Maurice Dufrasne",
+      "match_id": "5837032",
+      "city": "Burnley",
+      "stadium": "Turf Moor",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/burnley-vs-lincoln-city/2a8xsp#5837032",
+      "checked_at": "2026-12-01T23:29:31.433Z"
+    },
+    {
+      "match_id": "5837031",
+      "city": "Bristol",
+      "stadium": "Ashton Gate Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/bristol-city-vs-stoke-city/2v8bgu#5837031",
+      "checked_at": "2026-12-01T23:29:31.501Z"
+    },
+    {
+      "match_id": "5811847",
+      "city": "Genk",
+      "stadium": "Cegeka Arena",
       "country": "Belgium",
-      "source_url": "https://www.fotmob.com/matches/union-stgilloise-vs-standard-liege/2o2d9v#5811853",
-      "checked_at": "2026-12-01T10:36:29.837Z"
+      "source_url": "https://www.fotmob.com/matches/lommel-vs-genk/2ax8wc#5811847",
+      "checked_at": "2026-12-01T23:29:31.625Z"
     },
     {
-      "match_id": "5887719",
-      "city": "Barcelos",
-      "stadium": "Estádio Cidade de Barcelos",
-      "country": "Portugal",
-      "source_url": "https://www.fotmob.com/matches/gil-vicente-vs-arouca/6gyvnwh#5887719",
-      "checked_at": "2026-12-01T10:36:30.275Z"
+      "match_id": "5837041",
+      "city": "Wrexham (Wrecsam)",
+      "stadium": "Racecourse Ground",
+      "country": "Wales",
+      "source_url": "https://www.fotmob.com/matches/blackburn-rovers-vs-wrexham/2tumj5#5837041",
+      "checked_at": "2026-12-01T23:29:31.642Z"
+    },
+    {
+      "match_id": "5795590",
+      "city": "Hull",
+      "stadium": "MKM Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/leeds-united-vs-hull-city/2fd1z6#5795590",
+      "checked_at": "2026-12-01T23:29:31.806Z"
+    },
+    {
+      "match_id": "5837034",
+      "city": "Middlesbrough",
+      "stadium": "Riverside Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/middlesbrough-vs-bolton-wanderers/2f4za9#5837034",
+      "checked_at": "2026-12-01T23:29:31.871Z"
+    },
+    {
+      "match_id": "5837038",
+      "city": "Swansea",
+      "stadium": "Swansea.com Stadium",
+      "country": "Wales",
+      "source_url": "https://www.fotmob.com/matches/swansea-city-vs-queens-park-rangers/3d6h1w#5837038",
+      "checked_at": "2026-12-01T23:29:32.237Z"
+    },
+    {
+      "match_id": "5837037",
+      "city": "Southampton, Hampshire",
+      "stadium": "St. Mary's Stadium",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/southampton-vs-west-ham-united/2f9dtq#5837037",
+      "checked_at": "2026-12-01T23:29:32.387Z"
+    },
+    {
+      "match_id": "5837030",
+      "city": "Birmingham",
+      "stadium": "St. Andrew's @ Knighthead Park",
+      "country": "England",
+      "source_url": "https://www.fotmob.com/matches/cardiff-city-vs-birmingham-city/2e28e1#5837030",
+      "checked_at": "2026-12-01T23:29:32.622Z"
     }
   ],
   "errors": [
