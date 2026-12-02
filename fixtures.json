@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T23:28:59.991Z",
-  "coverage_from": "2026-11-23T23:28:59.991Z",
-  "coverage_to": "2026-12-29T23:28:59.991Z",
+  "updated_at": "2026-12-02T17:24:31.874Z",
+  "coverage_from": "2026-11-24T17:24:31.874Z",
+  "coverage_to": "2026-12-30T17:24:31.874Z",
   "checked_club_ids": [
     9826,
     10252,
@@ -98,7 +98,7 @@
       "kickoff_local": "2026-12-02T18:00:00",
       "venue_timezone": "Europe/Berlin",
       "timezone_basis": "Domestic competition country",
-      "status": "Scheduled",
+      "status": "In progress",
       "source_url": "https://www.fotmob.com/matches/kaiserslautern-vs-freiburg/2b40gg#6545821",
       "team_source_url": "https://www.fotmob.com/teams/8358/fixtures/team"
     },
