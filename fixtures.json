@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T21:29:26.981Z",
-  "coverage_from": "2026-11-25T21:29:26.981Z",
-  "coverage_to": "2026-12-31T21:29:26.981Z",
+  "updated_at": "2026-12-03T23:29:13.696Z",
+  "coverage_from": "2026-11-25T23:29:13.696Z",
+  "coverage_to": "2026-12-31T23:29:13.696Z",
   "checked_club_ids": [
     9826,
     10252,
@@ -83,25 +83,6 @@
     6019
   ],
   "fixtures": [
-    {
-      "match_id": "1000024659",
-      "club_id": 10267,
-      "home": "Real Jaén",
-      "home_id": 7799,
-      "away": "Valencia",
-      "away_id": 10267,
-      "competition": "Copa del Rey",
-      "competition_id": 138,
-      "competition_type": "cup",
-      "round": "",
-      "kickoff_utc": "2026-12-03T20:00:00.000Z",
-      "kickoff_local": "2026-12-03T21:00:00",
-      "venue_timezone": "Europe/Madrid",
-      "timezone_basis": "Domestic competition country",
-      "status": "In progress",
-      "source_url": "https://www.fotmob.com/matches/real-jaen-vs-valencia/2p63c2#1000024659",
-      "team_source_url": "https://www.fotmob.com/teams/10267/fixtures/team"
-    },
     {
       "match_id": "5846035",
       "club_id": 10008,
