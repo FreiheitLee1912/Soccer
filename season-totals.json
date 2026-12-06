@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:34:02.695Z",
+  "updated_at": "2026-12-06T03:10:53.082Z",
   "season": "2026/2027",
   "definition": "Source-published domestic league season totals; FotMob uses the listed club and league statistics tables. Zero goals/assists require explicit current-season evidence, not squad defaults or leaderboard absence. Sofascore is an independently sourced fallback. Each tuple retains its own provider. Missing values are not assumed to be zero.",
   "rows": [
@@ -8,8 +8,8 @@
       "club_id": 9905,
       "league": "Bundesliga",
       "season": "2026/2027",
-      "apps": 11,
-      "minutes": 975,
+      "apps": 12,
+      "minutes": 1064,
       "goals": 0,
       "assists": 2,
       "provider": "FotMob",
@@ -26,7 +26,7 @@
       "season_id": "1000001451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1053679",
@@ -69,15 +69,15 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1055136",
       "club_id": 8655,
       "league": "EFL Championship",
       "season": "2026/2027",
-      "apps": 14,
-      "minutes": 925,
+      "apps": 15,
+      "minutes": 970,
       "goals": 2,
       "assists": 2,
       "provider": "FotMob",
@@ -93,17 +93,17 @@
       "season_id": "1000000498",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1072117",
       "club_id": 9746,
       "league": "Ligue 1",
       "season": "2026/2027",
-      "apps": 9,
-      "minutes": 401,
+      "apps": 10,
+      "minutes": 491,
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "provider": "FotMob",
       "source_url": "https://www.fotmob.com/teams/9746/stats/team",
       "statistics_url": "https://data.fotmob.com/stats/53/season/1000001834/mins_played.json",
@@ -118,7 +118,7 @@
       "season_id": "1000001834",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1122594",
@@ -143,7 +143,7 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1134460",
@@ -186,15 +186,15 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1134467",
       "club_id": 8358,
       "league": "Bundesliga",
       "season": "2026/2027",
-      "apps": 10,
-      "minutes": 721,
+      "apps": 11,
+      "minutes": 811,
       "goals": 5,
       "assists": 0,
       "provider": "FotMob",
@@ -211,7 +211,7 @@
       "season_id": "1000001451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1134524",
@@ -236,7 +236,7 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1134723",
@@ -261,7 +261,7 @@
       "season_id": "36577",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1134759",
@@ -286,7 +286,7 @@
       "season_id": "1000001451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1155066",
@@ -311,7 +311,7 @@
       "season_id": "1000001451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1155621",
@@ -336,8 +336,8 @@
       "club_id": 8559,
       "league": "EFL Championship",
       "season": "2026/2027",
-      "apps": 12,
-      "minutes": 533,
+      "apps": 13,
+      "minutes": 544,
       "goals": 3,
       "assists": 1,
       "provider": "FotMob",
@@ -353,7 +353,7 @@
       "season_id": "1000000498",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1233852",
@@ -377,15 +377,15 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1269404",
       "club_id": 158085,
       "league": "Primeira Liga",
       "season": "2026/2027",
-      "apps": 12,
-      "minutes": 1004,
+      "apps": 13,
+      "minutes": 1090,
       "goals": 1,
       "assists": 0,
       "provider": "FotMob",
@@ -402,7 +402,7 @@
       "season_id": "40067",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1308600",
@@ -427,7 +427,7 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1308624",
@@ -451,15 +451,15 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1319774",
       "club_id": 8427,
       "league": "EFL Championship",
       "season": "2026/2027",
-      "apps": 16,
-      "minutes": 817,
+      "apps": 17,
+      "minutes": 902,
       "goals": 1,
       "assists": 0,
       "provider": "FotMob",
@@ -476,7 +476,7 @@
       "season_id": "1000000498",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1336906",
@@ -500,15 +500,15 @@
       "season_id": "1000000498",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1337143",
       "club_id": 9788,
       "league": "Bundesliga",
       "season": "2026/2027",
-      "apps": 7,
-      "minutes": 491,
+      "apps": 8,
+      "minutes": 581,
       "goals": 0,
       "assists": 2,
       "provider": "FotMob",
@@ -525,15 +525,15 @@
       "season_id": "1000001451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1337282",
       "club_id": 8640,
       "league": "Eredivisie",
       "season": "2026/2027",
-      "apps": 13,
-      "minutes": 1093,
+      "apps": 14,
+      "minutes": 1183,
       "goals": 2,
       "assists": 1,
       "provider": "FotMob",
@@ -549,7 +549,7 @@
       "season_id": "36577",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1381856",
@@ -573,7 +573,7 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1423125",
@@ -598,8 +598,8 @@
       "club_id": 8358,
       "league": "Bundesliga",
       "season": "2026/2027",
-      "apps": 10,
-      "minutes": 194,
+      "apps": 11,
+      "minutes": 201,
       "goals": 1,
       "assists": 0,
       "provider": "FotMob",
@@ -616,7 +616,7 @@
       "season_id": "1000001451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1437306",
@@ -641,7 +641,7 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1513227",
@@ -666,7 +666,7 @@
       "season_id": "38004",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1513227",
@@ -678,7 +678,7 @@
       "goals": null,
       "assists": null,
       "status": "No verified season totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1515636",
@@ -702,7 +702,7 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1583858",
@@ -727,7 +727,7 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1611149",
@@ -752,7 +752,7 @@
       "season_id": "38843",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1611437",
@@ -776,7 +776,7 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1627706",
@@ -801,15 +801,15 @@
       "season_id": "1000001451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1714197",
       "club_id": 9746,
       "league": "Ligue 1",
       "season": "2026/2027",
-      "apps": 10,
-      "minutes": 409,
+      "apps": 11,
+      "minutes": 488,
       "goals": 1,
       "assists": 1,
       "provider": "FotMob",
@@ -825,7 +825,7 @@
       "season_id": "1000001834",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-1717127",
@@ -850,7 +850,7 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-202643",
@@ -875,7 +875,7 @@
       "season_id": "36781",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-430838",
@@ -900,7 +900,7 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-523731",
@@ -925,7 +925,7 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-604044",
@@ -949,15 +949,15 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-621515",
       "club_id": 9826,
       "league": "Premier League",
       "season": "2026/2027",
-      "apps": 13,
-      "minutes": 1133,
+      "apps": 14,
+      "minutes": 1223,
       "goals": 1,
       "assists": 3,
       "provider": "FotMob",
@@ -973,7 +973,7 @@
       "season_id": "36781",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-629805",
@@ -998,15 +998,15 @@
       "season_id": "1000001451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-648393",
       "club_id": 8658,
       "league": "EFL Championship",
       "season": "2026/2027",
-      "apps": 18,
-      "minutes": 1597,
+      "apps": 19,
+      "minutes": 1687,
       "goals": 0,
       "assists": 2,
       "provider": "FotMob",
@@ -1023,15 +1023,15 @@
       "season_id": "1000000498",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-727817",
       "club_id": 8226,
       "league": "Bundesliga",
       "season": "2026/2027",
-      "apps": 9,
-      "minutes": 725,
+      "apps": 10,
+      "minutes": 815,
       "goals": 0,
       "assists": 0,
       "provider": "FotMob",
@@ -1048,15 +1048,15 @@
       "season_id": "1000001451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-728765",
       "club_id": 9902,
       "league": "Premier League",
       "season": "2026/2027",
-      "apps": 11,
-      "minutes": 572,
+      "apps": 12,
+      "minutes": 598,
       "goals": 1,
       "assists": 0,
       "provider": "FotMob",
@@ -1073,7 +1073,7 @@
       "season_id": "36781",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-848289",
@@ -1097,7 +1097,7 @@
       "season_id": "38843",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-851626",
@@ -1122,15 +1122,15 @@
       "season_id": "1000001451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-857120",
       "club_id": 9746,
       "league": "Ligue 1",
       "season": "2026/2027",
-      "apps": 10,
-      "minutes": 871,
+      "apps": 11,
+      "minutes": 961,
       "goals": 0,
       "assists": 1,
       "provider": "FotMob",
@@ -1147,7 +1147,7 @@
       "season_id": "1000001834",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-878296",
@@ -1172,7 +1172,7 @@
       "season_id": "1000001451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-887704",
@@ -1197,7 +1197,7 @@
       "season_id": "1000001834",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-915102",
@@ -1222,32 +1222,31 @@
       "season_id": "36781",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-915111",
       "club_id": 9788,
       "league": "Bundesliga",
       "season": "2026/2027",
-      "apps": 9,
-      "minutes": 513,
+      "apps": 10,
+      "minutes": 593,
       "goals": 2,
-      "assists": 0,
+      "assists": 1,
       "provider": "FotMob",
       "source_url": "https://www.fotmob.com/teams/9788/stats/team",
       "statistics_url": "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json",
       "statistics_urls": {
         "mins_played": "https://data.fotmob.com/stats/54/season/1000001451/mins_played.json",
         "goals": "https://data.fotmob.com/stats/54/season/1000001451/goals.json",
-        "goal_assist": "https://data.fotmob.com/stats/54/season/1000001451/goal_assist.json",
-        "zero_confirmation": "https://www.fotmob.com/players/915111/player"
+        "goal_assist": "https://data.fotmob.com/stats/54/season/1000001451/goal_assist.json"
       },
       "totals_method": "league-statistics-v2",
       "fotmob_player_id": 915111,
       "season_id": "1000001451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-922834",
@@ -1272,7 +1271,7 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-924610",
@@ -1297,15 +1296,15 @@
       "season_id": "36072",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-935728",
       "club_id": 8463,
       "league": "Premier League",
       "season": "2026/2027",
-      "apps": 12,
-      "minutes": 842,
+      "apps": 13,
+      "minutes": 918,
       "goals": 0,
       "assists": 1,
       "provider": "FotMob",
@@ -1322,16 +1321,16 @@
       "season_id": "36781",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-942393",
       "club_id": 8639,
       "league": "Ligue 1",
       "season": "2026/2027",
-      "apps": 6,
-      "minutes": 362,
-      "goals": 3,
+      "apps": 7,
+      "minutes": 447,
+      "goals": 4,
       "assists": 0,
       "provider": "FotMob",
       "source_url": "https://www.fotmob.com/teams/8639/stats/team",
@@ -1347,7 +1346,7 @@
       "season_id": "1000001834",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "fm-980792",
@@ -1371,7 +1370,7 @@
       "season_id": "1000000498",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-002",
@@ -1396,15 +1395,15 @@
       "season_id": "36781",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-007",
       "club_id": 8669,
       "league": "Premier League",
       "season": "2026/2027",
-      "apps": 9,
-      "minutes": 644,
+      "apps": 10,
+      "minutes": 734,
       "goals": 2,
       "assists": 0,
       "provider": "FotMob",
@@ -1421,7 +1420,7 @@
       "season_id": "36781",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-009",
@@ -1446,7 +1445,7 @@
       "season_id": "36781",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-011",
@@ -1458,15 +1457,15 @@
       "goals": null,
       "assists": null,
       "status": "No verified season totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-013",
       "club_id": 8655,
       "league": "EFL Championship",
       "season": "2026/2027",
-      "apps": 8,
-      "minutes": 107,
+      "apps": 9,
+      "minutes": 121,
       "goals": 0,
       "assists": 1,
       "provider": "FotMob",
@@ -1483,7 +1482,7 @@
       "season_id": "1000000498",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-016",
@@ -1508,7 +1507,7 @@
       "season_id": "1000000498",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-025",
@@ -1533,7 +1532,7 @@
       "season_id": "1000001451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-031",
@@ -1565,8 +1564,8 @@
       "club_id": 9829,
       "league": "Ligue 1",
       "season": "2026/2027",
-      "apps": 5,
-      "minutes": 267,
+      "apps": 6,
+      "minutes": 340,
       "goals": 0,
       "assists": 0,
       "provider": "FotMob",
@@ -1583,7 +1582,7 @@
       "season_id": "1000001834",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-053",
@@ -1608,7 +1607,7 @@
       "season_id": "37803",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-067",
@@ -1633,15 +1632,15 @@
       "season_id": "36577",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-069",
       "club_id": 8614,
       "league": "Eredivisie",
       "season": "2026/2027",
-      "apps": 9,
-      "minutes": 647,
+      "apps": 10,
+      "minutes": 716,
       "goals": 0,
       "assists": 3,
       "provider": "FotMob",
@@ -1658,7 +1657,7 @@
       "season_id": "36577",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-anriechase",
@@ -1683,7 +1682,7 @@
       "season_id": "38611",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-daikimatsuoka",
@@ -1706,7 +1705,7 @@
       "fotmob_player_id": 1023982,
       "season_id": "36422",
       "scope": "Listed club in the domestic league",
-      "status": "Verified source totals",
+      "status": "Saved verified totals (refresh failed)",
       "checked_at": "2026-12-05T03:34:02.695Z"
     },
     {
@@ -1732,7 +1731,7 @@
       "season_id": "36832",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-genkiharaguchi",
@@ -1756,15 +1755,15 @@
       "season_id": "1000000428",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-hayatematsuda",
       "club_id": 9904,
       "league": "2. Bundesliga",
       "season": "2026/2027",
-      "apps": 9,
-      "minutes": 386,
+      "apps": 10,
+      "minutes": 417,
       "goals": 0,
       "assists": 0,
       "provider": "FotMob",
@@ -1781,7 +1780,7 @@
       "season_id": "40044",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-hirokiakiyama",
@@ -1806,15 +1805,15 @@
       "season_id": "40044",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-hirokisekine",
       "club_id": 8150,
       "league": "2. Bundesliga",
       "season": "2026/2027",
-      "apps": 13,
-      "minutes": 1169,
+      "apps": 14,
+      "minutes": 1259,
       "goals": 1,
       "assists": 0,
       "provider": "FotMob",
@@ -1831,7 +1830,7 @@
       "season_id": "40044",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-hirotakayamada",
@@ -1856,7 +1855,7 @@
       "season_id": "1000000325",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-itsukiurata",
@@ -1881,7 +1880,7 @@
       "season_id": "1000002048",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-joelchimafujita",
@@ -1906,7 +1905,7 @@
       "season_id": "40044",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-junnosukesuzuki",
@@ -1931,7 +1930,7 @@
       "season_id": "35802",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-juntoba",
@@ -1956,7 +1955,7 @@
       "season_id": "1000000325",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-katsuyukiishibashi",
@@ -1981,8 +1980,8 @@
       "club_id": 161744,
       "league": "Segunda Division",
       "season": "2026/2027",
-      "apps": 13,
-      "minutes": 1141,
+      "apps": 14,
+      "minutes": 1231,
       "goals": 1,
       "assists": 0,
       "provider": "FotMob",
@@ -1999,7 +1998,7 @@
       "season_id": "1000002232",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-keigotsunemoto",
@@ -2024,7 +2023,7 @@
       "season_id": "37305",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-kentoshiogai",
@@ -2049,15 +2048,15 @@
       "season_id": "40044",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-kojimiyoshi",
       "club_id": 9911,
       "league": "2. Bundesliga",
       "season": "2026/2027",
-      "apps": 13,
-      "minutes": 951,
+      "apps": 14,
+      "minutes": 965,
       "goals": 2,
       "assists": 1,
       "provider": "FotMob",
@@ -2073,7 +2072,7 @@
       "season_id": "40044",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-koyoshigema",
@@ -2098,7 +2097,7 @@
       "season_id": "1000000325",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-masakimurata",
@@ -2110,7 +2109,7 @@
       "goals": null,
       "assists": null,
       "status": "No verified season totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-nickschmidt",
@@ -2122,7 +2121,7 @@
       "goals": null,
       "assists": null,
       "status": "No verified season totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-nikotakahashi",
@@ -2147,7 +2146,7 @@
       "season_id": "40044",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-rentotakaoka",
@@ -2171,7 +2170,7 @@
       "season_id": "1000000428",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-rikutoiida",
@@ -2196,7 +2195,7 @@
       "season_id": "1000000325",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-ryonosukeohori",
@@ -2221,7 +2220,7 @@
       "season_id": "1000000451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-ryotaroito",
@@ -2246,7 +2245,7 @@
       "season_id": "1000002232",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-shingonakano",
@@ -2271,7 +2270,7 @@
       "season_id": "38611",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-shinnosukefukuda",
@@ -2296,7 +2295,7 @@
       "season_id": "37304",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-shintaappelkamp",
@@ -2308,15 +2307,15 @@
       "goals": null,
       "assists": null,
       "status": "No verified season totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-shiofukuda",
       "club_id": 8295,
       "league": "2. Bundesliga",
       "season": "2026/2027",
-      "apps": 11,
-      "minutes": 943,
+      "apps": 12,
+      "minutes": 1033,
       "goals": 3,
       "assists": 2,
       "provider": "FotMob",
@@ -2332,7 +2331,7 @@
       "season_id": "40044",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-shofukuda",
@@ -2357,7 +2356,7 @@
       "season_id": "35802",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-shoyanakajima",
@@ -2399,7 +2398,7 @@
       "season_id": "38611",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-sotamino",
@@ -2424,7 +2423,7 @@
       "season_id": "38630",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-taichihara",
@@ -2448,7 +2447,7 @@
       "season_id": "40044",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-taigaseguchi",
@@ -2472,7 +2471,7 @@
       "fotmob_player_id": 1718261,
       "season_id": "36422",
       "scope": "Listed club in the domestic league",
-      "status": "Verified source totals",
+      "status": "Saved verified totals (refresh failed)",
       "checked_at": "2026-12-05T03:34:02.695Z"
     },
     {
@@ -2498,7 +2497,7 @@
       "season_id": "40044",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-taiseimiyashiro",
@@ -2522,7 +2521,7 @@
       "season_id": "1000002232",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-takatoraeinaga",
@@ -2547,7 +2546,7 @@
       "season_id": "1000000428",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-takutooshima",
@@ -2590,7 +2589,7 @@
       "season_id": "40044",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-tsubasakasayanagi",
@@ -2614,7 +2613,7 @@
       "season_id": "1000000428",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-williampopp",
@@ -2657,7 +2656,7 @@
       "season_id": "40044",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-yukikobayashi",
@@ -2682,7 +2681,7 @@
       "season_id": "37304",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-yumekiyoshinaga",
@@ -2707,15 +2706,15 @@
       "season_id": "1000000428",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     },
     {
       "player_id": "jp-new-yutanakayama",
       "club_id": 8687,
       "league": "Serbian SuperLiga",
       "season": "2026/2027",
-      "apps": 10,
-      "minutes": 899,
+      "apps": 11,
+      "minutes": 989,
       "goals": 0,
       "assists": 0,
       "provider": "FotMob",
@@ -2732,7 +2731,7 @@
       "season_id": "1000000451",
       "scope": "Listed club in the domestic league",
       "status": "Verified source totals",
-      "checked_at": "2026-12-05T03:34:02.695Z"
+      "checked_at": "2026-12-06T03:10:53.082Z"
     }
   ],
   "errors": [
