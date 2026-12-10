@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "0 21 * * *"   # 06:00 JST (UTC+9); a Claude cloud task also dispatches at 06:00
+    - cron: "30 22 * * *"   # 07:30 JST once daily (UTC+9)
   workflow_dispatch:
     inputs:
       country:
