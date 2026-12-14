@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "30 22 * * *"   # 07:30 JST once daily (UTC+9)
+    - cron: "30 22 * * *"   # Transfers only, 07:30 JST
+    - cron: "0 23,0 * * *"   # Japanese Players Abroad, 08:00 and 09:00 JST
   workflow_dispatch:
     inputs:
       country:
@@ -32,17 +33,17 @@ jobs:
           fetch-depth: 0
 
       - uses: actions/setup-python@v5
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '0 23,0 * * *'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Install data-builder dependencies
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '0 23,0 * * *'
         run: pip install -r requirements.txt
 
       - name: Refresh selected data
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '0 23,0 * * *'
         env:
           TARGET_COUNTRY: ${{ github.event.inputs.country || 'all' }}
         run: |
@@ -61,7 +62,7 @@ jobs:
           esac
 
       - name: Commit refreshed CSV and browser data
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '0 23,0 * * *'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -79,43 +80,45 @@ jobs:
         run: node --test tests/*.test.cjs
 
       - name: Refresh UEFA competition registration
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '30 22 * * *'
         run: node refresh-uefa-registration.cjs || echo "::warning::UEFA registration source unavailable; preserving verified evidence"
 
       - name: Refresh source-confirmed completed matches
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '30 22 * * *'
         run: node refresh-completed-matches.cjs || echo "::warning::Completed-match source unavailable; preserving last verified results"
 
       - name: Refresh published club stadium locations
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '30 22 * * *'
         run: node refresh-team-locations.cjs || echo "::warning::Club locations unavailable; preserving verified map coordinates"
 
       - name: Refresh Japanese player scheduled fixtures
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '30 22 * * *'
         run: node refresh-fixtures.cjs || echo "::warning::Fixture source unavailable; preserving last verified schedule"
 
       - name: Refresh source-confirmed match venues
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '30 22 * * *'
         run: node refresh-venues.cjs || echo "::warning::Venue source unavailable; preserving last verified venues"
 
       - name: Refresh Sofascore season ratings
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '30 22 * * *'
         run: node refresh-sofascore.cjs || echo "::warning::Sofascore unavailable; preserving last verified season ratings"
 
       - name: Refresh published player market valuations
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '30 22 * * *'
         run: node refresh-market-values.cjs || echo "::warning::Market valuations unavailable; preserving verified values"
 
       - name: Refresh published league season totals
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '30 22 * * *'
         run: node refresh-season-totals.cjs || echo "::warning::Season stats unavailable; preserving last verified totals"
 
       - name: Validate match data before publication
         run: node verify-report-data.cjs
 
       - name: Commit updated fixture snapshot
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.event.schedule != '30 22 * * *'
         run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add market-values.json team-locations.json fixtures.json fixture-venues.json sofascore-season.json season-totals.json weekly-records.json japanese-players.html
           if ! git diff --cached --quiet; then
             git commit -m "Refresh Japanese player fixtures, venues and season ratings"
