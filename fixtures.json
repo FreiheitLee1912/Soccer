@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T21:12:38.073Z",
-  "coverage_from": "2026-12-06T21:12:38.073Z",
-  "coverage_to": "2027-01-11T21:12:38.073Z",
+  "updated_at": "2026-12-15T16:34:16.520Z",
+  "coverage_from": "2026-12-07T16:34:16.520Z",
+  "coverage_to": "2027-01-12T16:34:16.520Z",
   "checked_club_ids": [
     9826,
     10252,
@@ -83,25 +83,6 @@
     6019
   ],
   "fixtures": [
-    {
-      "match_id": "5795560",
-      "club_id": 8667,
-      "home": "Hull",
-      "home_id": 8667,
-      "away": "Tottenham",
-      "away_id": 8586,
-      "competition": "Premier League",
-      "competition_id": 47,
-      "competition_type": "league",
-      "round": "",
-      "kickoff_utc": "2026-12-14T20:00:00.000Z",
-      "kickoff_local": "2026-12-14T20:00:00",
-      "venue_timezone": "Europe/London",
-      "timezone_basis": "Domestic competition country",
-      "status": "In progress",
-      "source_url": "https://www.fotmob.com/matches/tottenham-hotspur-vs-hull-city/2gmdmi#5795560",
-      "team_source_url": "https://www.fotmob.com/teams/8667/fixtures/team"
-    },
     {
       "match_id": "6538764",
       "club_id": 10235,
