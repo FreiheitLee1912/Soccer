@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T03:08:53.859Z",
-  "coverage_from": "2026-12-09T03:08:53.859Z",
-  "coverage_to": "2027-01-14T03:08:53.859Z",
+  "updated_at": "2026-12-17T21:06:56.295Z",
+  "coverage_from": "2026-12-09T21:06:56.295Z",
+  "coverage_to": "2027-01-14T21:06:56.295Z",
   "checked_club_ids": [
     9826,
     10252,
@@ -84,25 +84,6 @@
   ],
   "fixtures": [
     {
-      "match_id": "5987500",
-      "club_id": 213987,
-      "home": "Sabah FK",
-      "home_id": 951893,
-      "away": "Sumqayıt",
-      "away_id": 213987,
-      "competition": "Azerbaijan Premier League",
-      "competition_id": 262,
-      "competition_type": "league",
-      "round": "",
-      "kickoff_utc": "2026-12-17T11:00:00.000Z",
-      "kickoff_local": "2026-12-17T15:00:00",
-      "venue_timezone": "Asia/Baku",
-      "timezone_basis": "Domestic competition country",
-      "status": "Scheduled",
-      "source_url": "https://www.fotmob.com/matches/sumqayt-vs-sabah-fk/8o7zvslt#5987500",
-      "team_source_url": "https://www.fotmob.com/teams/213987/fixtures/team"
-    },
-    {
       "match_id": "6112544",
       "club_id": 8358,
       "home": "FK Kauno Žalgiris",
@@ -117,7 +98,7 @@
       "kickoff_local": "2026-12-17T22:00:00",
       "venue_timezone": "Europe/Vilnius",
       "timezone_basis": "Home club country",
-      "status": "Scheduled",
+      "status": "In progress",
       "source_url": "https://www.fotmob.com/matches/freiburg-vs-fk-kauno-zalgiris/19zv69wp#6112544",
       "team_source_url": "https://www.fotmob.com/teams/8358/fixtures/team"
     },
@@ -136,7 +117,7 @@
       "kickoff_local": "2026-12-17T22:00:00",
       "venue_timezone": "Europe/Bucharest",
       "timezone_basis": "Home club country",
-      "status": "Scheduled",
+      "status": "In progress",
       "source_url": "https://www.fotmob.com/matches/fc-kobenhavn-vs-universitatea-craiova/1iupdmsm#6112504",
       "team_source_url": "https://www.fotmob.com/teams/8391/fixtures/team"
     },
@@ -155,7 +136,7 @@
       "kickoff_local": "2026-12-17T21:00:00",
       "venue_timezone": "Europe/Belgrade",
       "timezone_basis": "Home club country",
-      "status": "Scheduled",
+      "status": "In progress",
       "source_url": "https://www.fotmob.com/matches/fk-crvena-zvezda-vs-trabzonspor/2t827o#6112409",
       "team_source_url": "https://www.fotmob.com/teams/8687/fixtures/team"
     },
@@ -174,7 +155,7 @@
       "kickoff_local": "2026-12-17T21:00:00",
       "venue_timezone": "Europe/Monaco",
       "timezone_basis": "Home club country",
-      "status": "Scheduled",
+      "status": "In progress",
       "source_url": "https://www.fotmob.com/matches/monaco-vs-lincoln-red-imps-fc/1ypmpeoa#6112400",
       "team_source_url": "https://www.fotmob.com/teams/9829/fixtures/team"
     },
@@ -193,7 +174,7 @@
       "kickoff_local": "2026-12-17T21:00:00",
       "venue_timezone": "Europe/Zurich",
       "timezone_basis": "Home club country",
-      "status": "Scheduled",
+      "status": "In progress",
       "source_url": "https://www.fotmob.com/matches/lugano-vs-sttruiden/2nbgx8#6112472",
       "team_source_url": "https://www.fotmob.com/teams/9997/fixtures/team"
     },
@@ -212,7 +193,7 @@
       "kickoff_local": "2026-12-17T22:00:00",
       "venue_timezone": "Europe/Athens",
       "timezone_basis": "Home club country",
-      "status": "Scheduled",
+      "status": "In progress",
       "source_url": "https://www.fotmob.com/matches/panathinaikos-vs-brighton-hove-albion/3fy29q#6112414",
       "team_source_url": "https://www.fotmob.com/teams/10204/fixtures/team"
     },
@@ -3200,6 +3181,25 @@
       "team_source_url": "https://www.fotmob.com/teams/9823/fixtures/team"
     },
     {
+      "match_id": "5868200",
+      "club_id": 10267,
+      "home": "Valencia",
+      "home_id": 10267,
+      "away": "Málaga",
+      "away_id": 9864,
+      "competition": "La Liga",
+      "competition_id": 87,
+      "competition_type": "league",
+      "round": "",
+      "kickoff_utc": "2027-01-09T17:30:00.000Z",
+      "kickoff_local": "2027-01-09T18:30:00",
+      "venue_timezone": "Europe/Madrid",
+      "timezone_basis": "Domestic competition country",
+      "status": "Scheduled",
+      "source_url": "https://www.fotmob.com/matches/malaga-vs-valencia/3cngla#5868200",
+      "team_source_url": "https://www.fotmob.com/teams/10267/fixtures/team"
+    },
+    {
       "match_id": "6861551",
       "club_id": 8427,
       "home": "Aston Villa",
@@ -3390,6 +3390,25 @@
       "team_source_url": "https://www.fotmob.com/teams/8669/fixtures/team"
     },
     {
+      "match_id": "5868191",
+      "club_id": 8560,
+      "home": "Deportivo Alavés",
+      "home_id": 9866,
+      "away": "Real Sociedad",
+      "away_id": 8560,
+      "competition": "La Liga",
+      "competition_id": 87,
+      "competition_type": "league",
+      "round": "",
+      "kickoff_utc": "2027-01-10T13:00:00.000Z",
+      "kickoff_local": "2027-01-10T14:00:00",
+      "venue_timezone": "Europe/Madrid",
+      "timezone_basis": "Domestic competition country",
+      "status": "Scheduled",
+      "source_url": "https://www.fotmob.com/matches/real-sociedad-vs-deportivo-alaves/2t2xeh#5868191",
+      "team_source_url": "https://www.fotmob.com/teams/8560/fixtures/team"
+    },
+    {
       "match_id": "5781854",
       "club_id": 8640,
       "home": "Feyenoord",
@@ -3426,44 +3445,6 @@
       "status": "Scheduled",
       "source_url": "https://www.fotmob.com/matches/psv-eindhoven-vs-feyenoord/2y2e3u#5781854",
       "team_source_url": "https://www.fotmob.com/teams/10235/fixtures/team"
-    },
-    {
-      "match_id": "5868191",
-      "club_id": 8560,
-      "home": "Deportivo Alavés",
-      "home_id": 9866,
-      "away": "Real Sociedad",
-      "away_id": 8560,
-      "competition": "La Liga",
-      "competition_id": 87,
-      "competition_type": "league",
-      "round": "",
-      "kickoff_utc": "2027-01-10T14:00:00.000Z",
-      "kickoff_local": "2027-01-10T15:00:00",
-      "venue_timezone": "Europe/Madrid",
-      "timezone_basis": "Domestic competition country",
-      "status": "Scheduled",
-      "source_url": "https://www.fotmob.com/matches/real-sociedad-vs-deportivo-alaves/2t2xeh#5868191",
-      "team_source_url": "https://www.fotmob.com/teams/8560/fixtures/team"
-    },
-    {
-      "match_id": "5868200",
-      "club_id": 10267,
-      "home": "Valencia",
-      "home_id": 10267,
-      "away": "Málaga",
-      "away_id": 9864,
-      "competition": "La Liga",
-      "competition_id": 87,
-      "competition_type": "league",
-      "round": "",
-      "kickoff_utc": "2027-01-10T14:00:00.000Z",
-      "kickoff_local": "2027-01-10T15:00:00",
-      "venue_timezone": "Europe/Madrid",
-      "timezone_basis": "Domestic competition country",
-      "status": "Scheduled",
-      "source_url": "https://www.fotmob.com/matches/malaga-vs-valencia/3cngla#5868200",
-      "team_source_url": "https://www.fotmob.com/teams/10267/fixtures/team"
     },
     {
       "match_id": "6861541",
@@ -3730,6 +3711,25 @@
       "status": "Scheduled",
       "source_url": "https://www.fotmob.com/matches/st-johnstone-vs-rangers/2e6yx4#5794005",
       "team_source_url": "https://www.fotmob.com/teams/8548/fixtures/team"
+    },
+    {
+      "match_id": "5881285",
+      "club_id": 10189,
+      "home": "Schalke 04",
+      "home_id": 10189,
+      "away": "Werder Bremen",
+      "away_id": 8697,
+      "competition": "Bundesliga",
+      "competition_id": 54,
+      "competition_type": "league",
+      "round": "",
+      "kickoff_utc": "2027-01-14T19:30:00.000Z",
+      "kickoff_local": "2027-01-14T20:30:00",
+      "venue_timezone": "Europe/Berlin",
+      "timezone_basis": "Domestic competition country",
+      "status": "Scheduled",
+      "source_url": "https://www.fotmob.com/matches/werder-bremen-vs-schalke-04/2y6uem#5881285",
+      "team_source_url": "https://www.fotmob.com/teams/10189/fixtures/team"
     }
   ]
 }
