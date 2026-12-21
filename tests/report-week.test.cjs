@@ -9,6 +9,17 @@ const elements = {};
 const document = {getElementById(id){return elements[id] ||= {value:'',innerHTML:'',textContent:id==='seed'?JSON.stringify(seed):'',addEventListener(){},setAttribute(){},classList:{toggle(){}}}},querySelectorAll(){return []}};
 const ctx = vm.createContext({document,location:{protocol:'file:'},window:{},console,URL,Blob});
 vm.runInContext(script,ctx);
+test('missing weekly ratings distinguish unused, absent, unrated and unknown records',()=>{
+  for(const [rows,label] of [
+    [[{status:'Unused substitute',rating:null}],'未上場'],
+    [[{status:'Not in match squad',rating:null}],'未進陣容'],
+    [[{status:'Substitute',rating:null}],'無評分'],
+    [[],'待確認']
+  ]) assert.ok(vm.runInContext(`weeklyRatingCell(${JSON.stringify(rows)})`,ctx).includes(label));
+  assert.ok(vm.runInContext("weeklyRatingCell([{status:'Started',rating:7.1}])",ctx).includes('7.1'));
+  const mixed=vm.runInContext("weeklyRatingCell([{status:'Started',rating:7.1},{status:'Substitute',rating:null}])",ctx);
+  assert.ok(mixed.includes('7.1')&&mixed.includes('無評分'));
+});
 test('Monday belongs to the preceding Sunday; Friday and Sunday share the week',()=>{
   for (const d of ['2026-10-09','2026-10-11','2026-10-12']) assert.equal(vm.runInContext(`reportWeek('${d}T20:00:00+02:00')`,ctx),'2026-W41');
 });
