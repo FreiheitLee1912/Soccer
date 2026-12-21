@@ -117,14 +117,25 @@ test('UEFA previews require positive registration evidence regardless of matchda
 test('European nonparticipant score renders under its competition within the domestic club filter',()=>{const saved=vm.runInContext('records',ctx);try{vm.runInContext(`records=[{match_id:'uefa-result',player_id:'fm-1053679',league:'Champions League',domestic_league:'Premier League',week:'2026-W42',club:'Aston Villa',club_id:10252,home:'Aston Villa',home_id:10252,away:'Viking',away_id:123,home_goals:2,away_goals:1,status:'Not in match squad',kickoff_local:'2026-10-21T20:00:00',source_url:'https://www.fotmob.com/matches/result'}];league='Premier League';mode='all'`,ctx);elements.search.value='Zion Suzuki';elements.week.value='2026-W42';vm.runInContext('render()',ctx);assert.ok(elements.content.innerHTML.includes('Champions League'));assert.ok(elements.content.innerHTML.includes('Not in match squad'));assert.ok(elements.content.innerHTML.includes('2 – 1'));}finally{ctx.savedRecords=saved;vm.runInContext("records=savedRecords;league='All leagues'",ctx);elements.search.value='';}});
 
 test('Atsuki Ito season summary retains verified scoring totals across report weeks',()=>{vm.runInContext(`totalsData={rows:[{player_id:'fm-1227813',club_id:8559,league:'EFL Championship',season:'2026/2027',apps:4,minutes:157,goals:2,assists:0}]};league='EFL Championship';mode='all'`,ctx);elements.search.value='Atsuki Ito';elements.week.value='2026-W42';vm.runInContext('render()',ctx);assert.equal(vm.runInContext("seasonTotalValue(filtered()[0].p,'goals')",ctx),2);assert.ok(elements.summary.innerHTML.includes('>2</td>'));elements.week.value='2026-W43';vm.runInContext('render()',ctx);assert.equal(vm.runInContext("seasonTotalValue(filtered()[0].p,'goals')",ctx),2);elements.search.value='';vm.runInContext("league='All leagues'",ctx)});
-test('previous matchday uses JST and results ignore report-week and player filters',()=>{
+test('previous matchday ignores report week but respects competition and player filters',()=>{
   const savedRecords=vm.runInContext('records',ctx),savedLeague=vm.runInContext('league',ctx),savedSearch=elements.search.value,savedWeek=elements.week.value;
   try {
-    vm.runInContext(`records=[{player_id:'sample',match_id:'final',kickoff_local:'2026-10-19T20:00:00',source_url:'https://www.fotmob.com/matches/example',home_goals:2,away_goals:1},{player_id:'sample',match_id:'future',kickoff_local:'2026-10-20T20:00:00',source_url:'https://www.fotmob.com/matches/example',home_goals:2,away_goals:1}];league='Nonexistent league'`,ctx);
+    vm.runInContext(`records=[{player_id:'sample',match_id:'final',kickoff_local:'2026-10-19T20:00:00',source_url:'https://www.fotmob.com/matches/example',home_goals:2,away_goals:1,name_en:'Sample Player',club:'Sample Club',league:'Coupe de France',competition_type:'cup',competition_id:134},{player_id:'sample',match_id:'future',kickoff_local:'2026-10-20T20:00:00',source_url:'https://www.fotmob.com/matches/example',home_goals:2,away_goals:1}];league='Nonexistent league'`,ctx);
     elements.search.value='nonexistent player';elements.week.value='2026-W01';
     assert.equal(vm.runInContext("previousMatchday(new Date('2026-10-19T23:00:00Z'))",ctx),'2026-10-19');
     assert.equal(vm.runInContext("previousMatchday(new Date('2026-12-31T23:00:00Z'))",ctx),'2026-12-31');
+    assert.equal(vm.runInContext("latestResultRows(new Date('2026-10-20T03:00:00Z')).length",ctx),0);
+    vm.runInContext("league='All leagues'",ctx);elements.search.value='Sample Player';elements['competition-filter'].value='cup';
     assert.equal(vm.runInContext("latestResultRows(new Date('2026-10-20T03:00:00Z')).map(x=>x.match_id).join(',')",ctx),'final');
+    vm.runInContext("league='cup:134'",ctx);
+    assert.equal(vm.runInContext("latestResultRows(new Date('2026-10-20T03:00:00Z')).length",ctx),1);
+    vm.runInContext("league='cup:133'",ctx);
+    assert.equal(vm.runInContext("latestResultRows(new Date('2026-10-20T03:00:00Z')).length",ctx),0);
+    vm.runInContext("league='All leagues'",ctx);
+    elements['competition-filter'].value='league';
+    assert.equal(vm.runInContext("latestResultRows(new Date('2026-10-20T03:00:00Z')).length",ctx),0);
+    elements['competition-filter'].value='all';elements.search.value='nonexistent';
+    assert.equal(vm.runInContext("latestResultRows(new Date('2026-10-20T03:00:00Z')).length",ctx),0);
     assert.ok(html.indexOf('id="today-panel"')<html.indexOf('id="stats"'));
     assert.match(html,/<details[^>]*id="database-toggle"[^>]*>/);
     assert.doesNotMatch(html,/<details[^>]*id="database-toggle"[^>]*\bopen(?:[\s=>])/);
