@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T21:07:22.853Z",
-  "coverage_from": "2026-12-13T21:07:22.853Z",
-  "coverage_to": "2027-01-18T21:07:22.853Z",
+  "updated_at": "2026-12-22T03:07:02.194Z",
+  "coverage_from": "2026-12-14T03:07:02.194Z",
+  "coverage_to": "2027-01-19T03:07:02.194Z",
   "checked_club_ids": [
     9826,
     10252,
@@ -83,25 +83,6 @@
     6019
   ],
   "fixtures": [
-    {
-      "match_id": "5795569",
-      "club_id": 10252,
-      "home": "Chelsea",
-      "home_id": 8455,
-      "away": "Aston Villa",
-      "away_id": 10252,
-      "competition": "Premier League",
-      "competition_id": 47,
-      "competition_type": "league",
-      "round": "",
-      "kickoff_utc": "2026-12-21T20:00:00.000Z",
-      "kickoff_local": "2026-12-21T20:00:00",
-      "venue_timezone": "Europe/London",
-      "timezone_basis": "Domestic competition country",
-      "status": "In progress",
-      "source_url": "https://www.fotmob.com/matches/chelsea-vs-aston-villa/2w6q11#5795569",
-      "team_source_url": "https://www.fotmob.com/teams/10252/fixtures/team"
-    },
     {
       "match_id": "5987585",
       "club_id": 213987,
