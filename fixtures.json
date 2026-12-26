@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T23:56:04.113Z",
-  "coverage_from": "2026-12-17T23:56:04.113Z",
-  "coverage_to": "2027-01-22T23:56:04.113Z",
+  "updated_at": "2026-12-26T01:57:04.227Z",
+  "coverage_from": "2026-12-18T01:57:04.227Z",
+  "coverage_to": "2027-01-23T01:57:04.227Z",
   "checked_club_ids": [
     9826,
     10252,
@@ -4110,6 +4110,25 @@
       "status": "Scheduled",
       "source_url": "https://www.fotmob.com/matches/monaco-vs-troyes/3bxlxt#5803053",
       "team_source_url": "https://www.fotmob.com/teams/9829/fixtures/team"
+    },
+    {
+      "match_id": "5765984",
+      "club_id": 1581,
+      "home": "Dinamo Zagreb",
+      "home_id": 10156,
+      "away": "Slaven",
+      "away_id": 1581,
+      "competition": "Croatian HNL",
+      "competition_id": 252,
+      "competition_type": "league",
+      "round": "",
+      "kickoff_utc": "2027-01-23T00:00:00.000Z",
+      "kickoff_local": "2027-01-23T01:00:00",
+      "venue_timezone": "Europe/Zagreb",
+      "timezone_basis": "Domestic competition country",
+      "status": "Scheduled",
+      "source_url": "https://www.fotmob.com/matches/slaven-vs-dinamo-zagreb/150gsy#5765984",
+      "team_source_url": "https://www.fotmob.com/teams/1581/fixtures/team"
     }
   ]
 }
