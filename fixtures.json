@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T21:07:18.503Z",
-  "coverage_from": "2026-12-18T21:07:18.503Z",
-  "coverage_to": "2027-01-23T21:07:18.503Z",
+  "updated_at": "2026-12-26T23:57:35.804Z",
+  "coverage_from": "2026-12-18T23:57:35.804Z",
+  "coverage_to": "2027-01-23T23:57:35.804Z",
   "checked_club_ids": [
     9826,
     10252,
@@ -83,25 +83,6 @@
     6019
   ],
   "fixtures": [
-    {
-      "match_id": "5811853",
-      "club_id": 7978,
-      "home": "Standard Liège",
-      "home_id": 9985,
-      "away": "Union St.Gilloise",
-      "away_id": 7978,
-      "competition": "Belgian Pro League",
-      "competition_id": 40,
-      "competition_type": "league",
-      "round": "",
-      "kickoff_utc": "2026-12-26T19:45:00.000Z",
-      "kickoff_local": "2026-12-26T20:45:00",
-      "venue_timezone": "Europe/Brussels",
-      "timezone_basis": "Domestic competition country",
-      "status": "In progress",
-      "source_url": "https://www.fotmob.com/matches/union-stgilloise-vs-standard-liege/2o2d9v#5811853",
-      "team_source_url": "https://www.fotmob.com/teams/7978/fixtures/team"
-    },
     {
       "match_id": "5811845",
       "club_id": 9997,
