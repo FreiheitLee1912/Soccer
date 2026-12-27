@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T21:07:04.441Z",
-  "coverage_from": "2026-12-19T21:07:04.441Z",
-  "coverage_to": "2027-01-24T21:07:04.441Z",
+  "updated_at": "2026-12-27T23:55:43.806Z",
+  "coverage_from": "2026-12-19T23:55:43.806Z",
+  "coverage_to": "2027-01-24T23:55:43.806Z",
   "checked_club_ids": [
     9826,
     10252,
@@ -83,25 +83,6 @@
     6019
   ],
   "fixtures": [
-    {
-      "match_id": "5888155",
-      "club_id": 9765,
-      "home": "Farense",
-      "home_id": 6004,
-      "away": "Portimonense",
-      "away_id": 9765,
-      "competition": "Liga Portugal 2",
-      "competition_id": 185,
-      "competition_type": "league",
-      "round": "",
-      "kickoff_utc": "2026-12-27T20:30:00.000Z",
-      "kickoff_local": "2026-12-27T20:30:00",
-      "venue_timezone": "Europe/Lisbon",
-      "timezone_basis": "Domestic competition country",
-      "status": "In progress",
-      "source_url": "https://www.fotmob.com/matches/farense-vs-portimonense/2217sa#5888155",
-      "team_source_url": "https://www.fotmob.com/teams/9765/fixtures/team"
-    },
     {
       "match_id": "5887719",
       "club_id": 158085,
