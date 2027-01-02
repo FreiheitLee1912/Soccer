@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T23:55:27.404Z",
-  "coverage_from": "2026-12-24T23:55:27.404Z",
-  "coverage_to": "2027-01-29T23:55:27.404Z",
+  "updated_at": "2027-01-02T01:13:27.452Z",
+  "coverage_from": "2026-12-25T01:13:27.452Z",
+  "coverage_to": "2027-01-30T01:13:27.452Z",
   "checked_club_ids": [
     9826,
     10252,
@@ -4775,6 +4775,25 @@
       "status": "Scheduled",
       "source_url": "https://www.fotmob.com/matches/lincoln-city-vs-queens-park-rangers/2v0qlx#5837426",
       "team_source_url": "https://www.fotmob.com/teams/10172/fixtures/team"
+    },
+    {
+      "match_id": "5765994",
+      "club_id": 1581,
+      "home": "Slaven",
+      "home_id": 1581,
+      "away": "NK Varaždin",
+      "away_id": 10165,
+      "competition": "Croatian HNL",
+      "competition_id": 252,
+      "competition_type": "league",
+      "round": "",
+      "kickoff_utc": "2027-01-30T00:00:00.000Z",
+      "kickoff_local": "2027-01-30T01:00:00",
+      "venue_timezone": "Europe/Zagreb",
+      "timezone_basis": "Domestic competition country",
+      "status": "Scheduled",
+      "source_url": "https://www.fotmob.com/matches/slaven-vs-nk-varazdin/152qcg#5765994",
+      "team_source_url": "https://www.fotmob.com/teams/1581/fixtures/team"
     }
   ]
 }
